@@ -4,8 +4,8 @@ Carnet personnel de hifdh, pensé pour compléter le cours de Coran du lundi et 
 
 ## Fonctionnement
 - Accueil : indicateurs des sourates apprises, pourcentage sur 114 sourates, état des cinq statuts, régularité, versets mémorisés et progression des 30 juz’.
-- Programme : semaine du mardi au lundi. Ajouter les consignes de la prof (apprentissage, révision, correction), la sourate et le passage. Choisir un jour, ou « Répartir automatiquement ». Les passages longs peuvent être divisés en plusieurs portions ; les consignes sont conservées et modifiables. Les notes générales par semaine sont facultatives.
-- Les révisions personnelles sont recalculées depuis les statuts et le journal : À corriger tous les jours ; À renforcer tous les 3 jours ; Maîtrisée tous les 7 jours. Les nouveaux passages sont proposés à J+1, J+3, J+7, J+14 et J+30. Les tâches dues non effectuées restent à revoir. Une révision personnelle entièrement couverte par les consignes de la prof n’est pas proposée deux fois.
+- Programme : semaine du mardi au lundi. Ajouter les consignes de Salima (apprentissage, révision, correction), la sourate et le passage. Choisir un jour, ou « Répartir automatiquement ». Les passages longs peuvent être divisés en plusieurs portions ; les consignes sont conservées et modifiables. Les notes générales par semaine sont facultatives.
+- Les révisions personnelles sont recalculées depuis les statuts et le journal : À corriger tous les jours ; À renforcer tous les 3 jours ; Maîtrisée tous les 7 jours. Les nouveaux passages sont proposés à J+1, J+3, J+7, J+14 et J+30. Les tâches dues non effectuées restent à revoir. Une révision personnelle entièrement couverte par les consignes de Salima n’est pas proposée deux fois.
 - Les jours suivants proposent une prévision indicative (simulation jusqu’à 14 jours, sans modifier les données). Le planning réel se recalcule après chaque séance enregistrée.
 - La quantité quotidienne évolue avec les versets acquis, et peut être réglée. Un passage entier peut dépasser la quantité cible ; le reste reste disponible.
 - La saisie rapide permet de noter apprentissage ou récitation et, si nécessaire, les hésitations ou erreurs. Le journal et la progression se mettent à jour ensemble.
@@ -20,6 +20,6 @@ Carnet personnel de hifdh, pensé pour compléter le cours de Coran du lundi et 
 4. Rouvrir l’adresse existante. Le cache hors ligne se met à jour. Si besoin, recharger la page.
 
 ## Données
-Le code ne contient pas de séances personnelles. Les données sont conservées dans le navigateur, avec la même clé de stockage que la V23. Les sauvegardes V23 et précédentes restent importables, les nouvelles sauvegardes incluent aussi les consignes de la prof. Si tu changes de site ou d'appareil, exporte le JSON, puis importe-le sur le nouveau site. Une option facultative permet de renseigner les acquis de Yasmin (Juz ‘Amma + Al-Mursalat à Al-Muddaththir), sans écraser ses statuts déjà renseignés comme acquis.
+Le code ne contient pas de séances personnelles. Les données sont conservées dans le navigateur, avec la même clé de stockage que la V23. Les sauvegardes V23 et précédentes restent importables, les nouvelles sauvegardes incluent aussi les consignes de Salima. Si tu changes de site ou d'appareil, exporte le JSON, puis importe-le sur le nouveau site. Une option facultative permet de renseigner les acquis de Yasmin (Juz ‘Amma + Al-Mursalat à Al-Muddaththir), sans écraser ses statuts déjà renseignés comme acquis.
 
 La police Google Fonts est facultative ; l’application reste utilisable hors ligne avec une police système.
