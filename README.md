@@ -9,7 +9,9 @@ Carnet personnel de hifdh, pensé pour compléter le cours de Coran du lundi et 
 - Les jours suivants proposent une prévision indicative (simulation jusqu’à 14 jours, sans modifier les données). Le planning réel se recalcule après chaque séance enregistrée.
 - La quantité quotidienne évolue avec les versets acquis, et peut être réglée. Un passage entier peut dépasser la quantité cible ; le reste reste disponible.
 - La saisie rapide permet de noter apprentissage ou récitation et, si nécessaire, les hésitations ou erreurs. Le journal et la progression se mettent à jour ensemble.
-- Les outils secondaires (lexique, astuces, signes de lecture, paramètres, sauvegardes) restent dans le menu. L’apprentissage guidé n’est plus l’écran principal. Les données existantes ne sont pas supprimées.
+- Depuis Accueil → Commencer ma séance guidée, le carnet propose le passage à travailler, une méthode adaptée à son statut (apprentissage, révision récente, correction, entretien), puis ouvre la saisie du résultat. Les consignes de Salima restent prioritaires.
+- Répétitions : depuis la séance ou le menu, modifier les objectifs de répétition pour les versets, les enchaînements et les tests. Les valeurs sont des repères, pas des obligations. Les réglages sont conservés dans le navigateur et dans les sauvegardes JSON.
+- Les outils secondaires (lexique, astuces, signes de lecture, paramètres, sauvegardes) restent dans le menu. Les données existantes ne sont pas supprimées.
 - La progression par versets/juz’ compte les sourates déclarées apprises et les passages appris explicitement enregistrés dans le journal. Elle ne comptabilise pas de passages non renseignés.
 - Pas de synchronisation automatique avec Tarteel : les résultats sont renseignés après chaque récitation.
 
