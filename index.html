@@ -460,6 +460,131 @@ input:not([type="checkbox"]):not([type="radio"]),textarea,select{font-size:16px!
 .plan-rating b,.plan-rating small{display:block}.plan-rating small{font-weight:500;color:var(--muted);margin-top:2px}
 #plan-result .modal-actions{display:flex!important}.plan-recite-intro h2{margin:7px 0}.plan-recite-intro p{margin:5px 0}
 @media(max-width:365px){.plan-row{gap:7px}.plan-row .btn{padding:8px 9px}.plan-summary h2{font-size:16px}}
+/* V24 — identité visuelle épurée et responsive */
+:root{--bg:#f6f4f8;--paper:#fff;--ink:#30283b;--muted:#77707f;--accent:#785c89;--accent-dark:#62466f;--soft:#efe8f4;--line:#e7e1eb;--green:#517a64;--green-bg:#e9f3ed;--orange:#a36a38;--orange-bg:#fff2e4;--red:#ac5165;--red-bg:#fbe9ee;--shadow:0 3px 14px rgba(56,35,70,.035)}
+body{background:var(--bg);font-family:'DM Sans',system-ui,sans-serif}
+.app{background:transparent;max-width:780px;padding:18px 18px 112px;border:0!important}
+.top{padding:0 0 16px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.top .headline{font-family:'Plus Jakarta Sans','DM Sans',system-ui,sans-serif;font-size:23px;font-weight:800;letter-spacing:-.9px;color:var(--ink);margin:0}
+.top .headline .ui-icon{display:inline-block;width:22px;height:22px;color:var(--accent);margin-right:7px;vertical-align:-3px}
+.menu-trigger,.home-shortcut{border-radius:11px!important;background:#fff!important;box-shadow:none!important}
+.card,.v24-card{background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow);padding:16px;margin-bottom:13px}
+.btn{background:var(--accent-dark);border-radius:11px;min-height:44px;font-weight:750}
+.btn.ghost{background:#fff;color:var(--accent-dark);border-color:#e1d7e8}
+.btn.soft{background:var(--soft);color:var(--accent-dark)}
+.btn.smallbtn{min-height:36px;border-radius:9px;padding:8px 11px;font-size:12px}
+.btn.full+.btn.full{margin-top:8px}
+.linkbtn{color:var(--accent-dark);font-weight:750}
+.main-bottom-nav{background:rgba(255,255,255,.97);box-shadow:0 -4px 20px #31213c0b;border-top:1px solid var(--line)}
+.main-bottom-inner{max-width:780px;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:7px 12px}
+.main-tab{border-radius:11px;min-height:58px;font-size:11px;font-weight:650;color:#82788b}
+.main-tab .tab-icon{width:32px;height:28px;background:transparent!important;box-shadow:none!important;color:inherit}
+.main-tab.active{background:#eee7f2;color:var(--accent-dark)}
+.main-tab.active .tab-icon{color:var(--accent-dark)}
+.main-tab .tab-icon svg{width:20px;height:20px}
+.v24-date{font-size:12px;font-weight:650;color:var(--muted);margin:0 0 3px;text-transform:capitalize}
+.v24-home-heading,.v24-program-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 14px}
+.v24-home-heading h2,.v24-program-title h2{font-size:25px;line-height:1.15;letter-spacing:-.7px;margin:0;font-weight:800}
+.v24-top-link{border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--accent-dark);display:flex;align-items:center;gap:6px;padding:9px 11px;font-size:12px;font-weight:750;white-space:nowrap}
+.v24-top-link svg{width:15px;height:15px}
+.v24-hero{background:#695078;color:#fff;border:1px solid #695078;border-radius:20px;padding:18px 18px 15px;margin-bottom:15px;box-shadow:0 6px 20px #4e375311}
+.v24-hero-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:15px}
+.v24-hero-label{font-size:12px;color:#ebdff2;font-weight:650}
+.v24-hero-top strong{font-size:40px;font-weight:750;letter-spacing:-1.6px;line-height:1.15;display:block;margin-top:3px}
+.v24-hero-top strong small{font-size:19px;color:#e8dcef;font-weight:650;letter-spacing:0}
+.v24-ring{width:82px;height:82px;position:relative;background:conic-gradient(#d7c6e5 var(--pct),#8d739e 0);border-radius:50%;display:grid;place-items:center;flex:0 0 auto}
+.v24-ring:before{content:'';position:absolute;inset:7px;background:#695078;border-radius:50%}
+.v24-ring span{position:relative;font-size:16px;font-weight:750}
+.v24-metrics{display:grid;grid-template-columns:1.15fr 1fr;gap:10px}
+.v24-metric{min-width:0;background:#ffffff13;border:1px solid #ffffff22;border-radius:12px;padding:10px 11px;display:grid;gap:3px}
+.v24-metric span{font-size:11px;color:#ede2f3;font-weight:650}
+.v24-metric strong{font-size:17px;font-weight:750;white-space:nowrap;letter-spacing:-.4px}
+.v24-metric small{font-size:11px;color:#e5d7ed}
+.v24-bar{height:6px;background:#eee8f1;border-radius:10px;overflow:hidden;margin:10px 0}
+.v24-bar i{display:block;height:100%;border-radius:10px;background:var(--accent)}
+.v24-hero .v24-bar{background:#ffffff20;margin:13px 0 0}
+.v24-hero .v24-bar i{background:#d6c3e3}
+.v24-home-grid{display:grid;gap:0;grid-template-columns:1fr}
+.v24-section-head{display:flex;justify-content:space-between;align-items:center;gap:9px;margin-bottom:11px}
+.v24-section-head h3,.v24-card h3{margin:0;font-size:15px;font-weight:800;letter-spacing:-.15px;color:var(--ink)}
+.v24-kicker{display:block;font-size:11px;font-weight:750;letter-spacing:.3px;color:var(--accent);margin:0 0 4px}
+.v24-count{border-radius:99px;background:var(--soft);color:var(--accent-dark);font-weight:750;padding:5px 9px;font-size:11px;white-space:nowrap}
+.v24-task-preview{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.v24-task-preview:last-of-type{border-bottom:0;margin-bottom:10px}
+.v24-task-preview b{font-size:13px;letter-spacing:-.1px}
+.v24-task-preview .small{margin-top:2px;line-height:1.35}
+.v24-task-symbol{width:36px;height:36px;flex:0 0 36px;border-radius:10px;display:grid;place-items:center;color:var(--accent-dark);background:var(--soft)}
+.v24-task-symbol.teacher{background:#e8f1ee;color:#4f7564}
+.v24-task-symbol svg{width:18px;height:18px}
+.v24-current-name{font-size:25px;font-weight:800;letter-spacing:-.7px;margin:5px 0}
+.v24-mini-divider{height:1px;background:var(--line);margin:18px 0 13px}
+.v24-statusbar{display:flex;height:8px;overflow:hidden;border-radius:8px;margin:12px 0 13px;background:#e9e5ed}
+.v24-statusbar i,.v24-status-list i{display:block;background:#d7d0de}
+.v24-statusbar .mastered,.v24-status-list .mastered{background:#83ab91}
+.v24-statusbar .strengthen,.v24-status-list .strengthen{background:#e2af6c}
+.v24-statusbar .correct,.v24-status-list .correct{background:#cf8494}
+.v24-statusbar .learning,.v24-status-list .learning{background:#a98cbb}
+.v24-status-list{display:grid;grid-template-columns:1fr 1fr;gap:5px 9px}
+.v24-status-list button{border:0;background:#f8f6fa;border-radius:8px;padding:8px 9px;display:flex;align-items:center;gap:6px;text-align:left;color:var(--ink);min-width:0;font-size:11px}
+.v24-status-list button i{height:8px;width:8px;flex:0 0 8px;border-radius:50%}
+.v24-status-list button span{flex:1}
+.v24-status-list button b{font-size:12px}
+.v24-week-title{display:grid;text-align:center;gap:2px}
+.v24-week-title b{font-size:14px}
+.v24-week-title span{font-size:11px;color:var(--muted)}
+.v24-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:14px 0}
+.v24-calendar button{border:1px solid transparent;color:var(--ink);background:#f8f6fa;border-radius:10px;display:grid;place-items:center;gap:4px;padding:8px 0;min-width:0;cursor:pointer}
+.v24-calendar button span{font-size:10px;color:var(--muted)}
+.v24-calendar button b{font-size:15px;font-weight:800}
+.v24-calendar button.selected{border-color:var(--accent);background:var(--accent-dark);color:#fff}
+.v24-calendar button.selected span{color:#e8dfed}
+.v24-calendar button.today:not(.selected){border-color:#cab5d5}
+.v24-calendar button i{display:block;width:5px;height:5px;border-radius:50%;background:transparent}
+.v24-calendar button i.done{background:#83ad95}
+.v24-calendar button i.assigned{background:#be9ecf}
+.v24-week-foot{display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:12px;color:var(--muted);margin:8px 0 2px}
+.v24-week-foot b{color:var(--ink);font-weight:750}
+.v24-teacher{border-top:3px solid #94b5a2}
+.v24-note{white-space:pre-wrap;overflow-wrap:anywhere;border-radius:10px;background:#f0f5f2;color:#385544;font-size:13px;padding:12px;margin:0 0 10px}
+.v24-program-row{display:flex;align-items:center;gap:9px;padding:11px 0;border-bottom:1px solid var(--line);min-width:0}
+.v24-program-row:last-child{border-bottom:0}
+.v24-program-row b{font-size:13px;line-height:1.3}
+.v24-program-row .small{line-height:1.35;margin-top:3px}
+.v24-program-row .btn{min-width:59px;flex:0 0 auto}
+.v24-program-row.is-done{opacity:.72}
+.v24-check{display:grid;place-items:center;border-radius:10px;width:30px;height:30px;flex:0 0 30px;background:var(--soft);color:var(--accent-dark)}
+.v24-check svg{width:16px;height:16px}
+.v24-check.done{background:var(--green-bg);color:var(--green);font-weight:800}
+.v24-check.alert{background:var(--red-bg);color:var(--red)}
+.v24-subhead{font-size:12px;color:var(--accent-dark);font-weight:750;margin:15px 0 0}
+.v24-free-links{display:flex;justify-content:space-between;gap:5px;margin-top:7px}
+.v24-details{margin-top:10px;font-size:13px}
+.v24-details summary{cursor:pointer;color:var(--accent-dark);font-size:13px;font-weight:750;padding:6px 0}
+.v24-assignment{display:flex;gap:8px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.v24-assignment b{font-size:12px}
+.v24-assignment small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
+.v24-assignment .iconbtn{flex:0 0 30px}
+.v24-juz-row{padding:11px 0;border-bottom:1px solid var(--line)}
+.v24-juz-row:last-child{border:none}
+.v24-juz-row .v24-bar{margin:5px 0}
+.v24-segment{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;border:1px solid var(--line);background:#f1edf4;border-radius:12px}
+.v24-segment label{position:relative;text-align:center;cursor:pointer;padding:9px 5px;border-radius:8px;color:var(--muted);font-size:13px;font-weight:750}
+.v24-segment label input{position:absolute;opacity:0}
+.v24-segment label:has(input:checked){background:white;color:var(--accent-dark);box-shadow:0 1px 5px #31213c12}
+.v24-rating-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.v24-rating-grid label{display:grid;place-items:center;gap:5px;text-align:center;font-size:11px;font-weight:750;cursor:pointer;border:1px solid var(--line);border-radius:11px;padding:12px 5px;line-height:1.25;color:var(--ink);background:#fff}
+.v24-rating-grid label input{width:17px;height:17px;margin:0;accent-color:var(--accent)}
+.v24-rating-grid label.correct:has(input:checked){background:var(--red-bg);border-color:#d397a4;color:var(--red)}
+.v24-rating-grid label.strengthen:has(input:checked){background:var(--orange-bg);border-color:#d8aa75;color:var(--orange)}
+.v24-rating-grid label.mastered:has(input:checked){background:var(--green-bg);border-color:#abd0b9;color:var(--green)}
+.v24-log-title{background:var(--soft);padding:13px 14px;border-radius:12px;margin:12px 0}
+.v24-log-title b{display:block;font-size:17px;color:var(--accent-dark)}
+.v24-log-title span{font-size:12px;color:var(--muted)}
+.v24-simple-check{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:650;margin-top:12px}
+#teacher-range[hidden],#v24-quality[hidden],#v24-learn-confirm[hidden]{display:none!important}
+.filter-chips{overflow-x:auto;max-width:100%;scrollbar-width:thin;flex-wrap:nowrap}
+@media(min-width:650px){.app{padding:23px 24px 110px}.v24-home-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:13px;align-items:stretch}.v24-home-grid .card{min-width:0}.v24-hero{padding:24px}.v24-hero-top strong{font-size:48px}.v24-metric strong{font-size:21px}.v24-calendar button{padding:11px 0}.v24-status-list{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:365px){.app{padding-left:12px;padding-right:12px}.v24-hero{padding:15px}.v24-metric{padding:9px}.v24-metric strong{font-size:15px}.v24-program-row{gap:7px}.v24-check{width:26px;height:26px;flex-basis:26px}.v24-home-heading h2,.v24-program-title h2{font-size:23px}}
 </style>
 </head>
 <body>
@@ -467,10 +592,9 @@ input:not([type="checkbox"]):not([type="radio"]),textarea,select{font-size:16px!
 <nav class="main-bottom-nav" aria-label="Navigation principale">
   <div class="main-bottom-inner">
     <button class="main-tab" data-nav="home" type="button" aria-label="Accueil"><span class="tab-icon" data-ico="home"></span><span>Accueil</span></button>
-    <button class="main-tab" data-nav="learn" type="button" aria-label="Apprendre"><span class="tab-icon" data-ico="book"></span><span>Apprendre</span></button>
-    <button class="main-tab main-tab-primary" data-nav="plan" type="button" aria-label="Planning de révision"><span class="tab-icon" data-ico="refresh"></span><span>Réviser</span></button>
-    <button class="main-tab" data-nav="surahs" type="button" aria-label="Mes sourates"><span class="tab-icon" data-ico="list"></span><span>Sourates</span></button>
-    <button class="main-tab" data-nav="sessions" type="button" aria-label="Mon journal"><span class="tab-icon" data-ico="calendar"></span><span>Journal</span></button>
+    <button class="main-tab" data-nav="plan" type="button" aria-label="Programme"><span class="tab-icon" data-ico="calendar"></span><span>Programme</span></button>
+    <button class="main-tab" data-nav="surahs" type="button" aria-label="Mes sourates"><span class="tab-icon" data-ico="book"></span><span>Sourates</span></button>
+    <button class="main-tab" data-nav="sessions" type="button" aria-label="Mon journal"><span class="tab-icon" data-ico="list"></span><span>Journal</span></button>
   </div>
 </nav>
 
@@ -560,9 +684,9 @@ const TYPES={memorisation:'Mémorisation',revision:'Révision',mixte:'Apprentiss
 const DBKEY='carnet-coran-violet-v5';
 const DIN_VOCAB=[];
 function localToday(){const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
-let today=localToday();let db={sessions:[],goals:[],mistakes:[],statuses:{},statusHistory:[],currentSurah:null,vocab:[],guided:null,dinSeeded:false,onboarded:false,lastBackupAt:null,plannerStarted:today,plannerTarget:0};let storeOK=true,hadStoredData=false;
+let today=localToday();let db={sessions:[],goals:[],mistakes:[],statuses:{},statusHistory:[],currentSurah:null,vocab:[],guided:null,dinSeeded:false,onboarded:false,lastBackupAt:null,plannerStarted:today,plannerTarget:0,teacherTasks:[],teacherNotes:{}};let storeOK=true,hadStoredData=false;
 try{const saved=localStorage.getItem(DBKEY);if(saved){hadStoredData=true;const v=JSON.parse(saved);if(v&&typeof v==='object')db={...db,...v};if(!Array.isArray(db.vocab))db.vocab=[]}}catch(e){storeOK=false}
-function save(){try{localStorage.setItem(DBKEY,JSON.stringify(db));storeOK=true}catch(e){storeOK=false;toast('Sauvegarde locale indisponible : exporte tes données depuis ⚙')}}
+function save(){v24Cache={sessions:null,length:-1,ranges:new Map(),history:new Map()};try{localStorage.setItem(DBKEY,JSON.stringify(db));storeOK=true}catch(e){storeOK=false;toast('Sauvegarde locale indisponible : exporte tes données depuis ⚙')}}
 function uid(){return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2,9)}`}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ss=id=>SURAH.find(x=>x.id===Number(id))||SURAH[0];
@@ -592,7 +716,7 @@ function convertDin(data){
   const vocab=DIN_VOCAB.map((w,i)=>({id:'din-word-'+i,...w,known:false,source:'Anciennes notes'}));
   return {statuses,sessions,mistakes:[],vocab,currentSurah:Number([...data.quranJournal].reverse().find(j=>j.learnSurah)?.learnSurah)||null};
 }
-let view='home',selectedSurah=null,goalDate=today,journalDate=today,sessionFilter='',surahSearch='',showSurahSearch=false,surahFilter='review',tipSelected='531',vocabFilter='all',vocabSearch='';
+let view='home',selectedSurah=null,goalDate=today,journalDate=today,sessionFilter='',surahSearch='',showSurahSearch=false,surahFilter='all',tipSelected='531',vocabFilter='all',vocabSearch='';
 function openMenu(){const s=document.querySelector('#sidebar');document.body.classList.add('drawer-open');s.inert=false;s.setAttribute('aria-hidden','false');document.querySelector('.menu-trigger').setAttribute('aria-expanded','true');}
 function closeMenu(){const s=document.querySelector('#sidebar');document.body.classList.remove('drawer-open');s.inert=true;s.setAttribute('aria-hidden','true');document.querySelector('.menu-trigger').setAttribute('aria-expanded','false');}
 
@@ -665,7 +789,8 @@ function rememberScroll(){scrollMemory[scrollKey()]=window.scrollY||document.doc
 function restoreScroll(key,top=0){requestAnimationFrame(()=>window.scrollTo({top:scrollMemory[key]??top,behavior:'instant'}))}
 function nav(to){rememberScroll();closeMenu();view=to;selectedSurah=null;document.querySelectorAll('[data-nav]').forEach(x=>x.classList.toggle('active',x.dataset.nav===to));render();restoreScroll(scrollKey())}
 function render(){
-  let title={home:'Mon Carnet Coran',learn:'Apprentissage',plan:'Ma séance du jour',surahs:selectedSurah?ss(selectedSurah).name:'Mes sourates',sessions:'Mon journal',tips:'Mes astuces',vocab:'Mon lexique',signs:'Signes de lecture'}[view];
+  v24Cache={sessions:null,length:-1,ranges:new Map(),history:new Map()};
+  let title={home:'Mon Carnet Coran',learn:'Apprentissage',plan:'Mon programme',surahs:selectedSurah?ss(selectedSurah).name:'Mes sourates',sessions:'Mon journal',tips:'Mes astuces',vocab:'Mon lexique',signs:'Signes de lecture'}[view];
   document.querySelector('#title').innerHTML=(view==='home'?ico('flower'):'')+esc(title);
   document.querySelector('.home-shortcut').hidden=(view==='home');
   document.querySelector('.search-trigger').hidden=!(view==='surahs'&&!selectedSurah);
@@ -677,7 +802,7 @@ function render(){
     x.classList.toggle('active',active);
     if(active)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current');
   });
-  document.querySelector('#main').innerHTML=view==='home'?home():view==='learn'?learnPage():view==='plan'?planPage():view==='surahs'?(selectedSurah?surahDetail(selectedSurah):surahList()):view==='sessions'?sessionsPage():view==='vocab'?vocabPage():view==='signs'?signsPage():tipsPage();
+  document.querySelector('#main').innerHTML=view==='home'?v24Home():view==='learn'?learnPage():view==='plan'?v24Program():view==='surahs'?(selectedSurah?surahDetail(selectedSurah):surahList()):view==='sessions'?sessionsPage():view==='vocab'?vocabPage():view==='signs'?signsPage():tipsPage();
 }
 function home(){
  const known=knownSurahs().length, percent=knownPercent(), issues=attentionSurahs();
@@ -700,7 +825,7 @@ function surahList(){
   const st=sStatus(s.id),fits=surahFilter==='all'||(surahFilter==='known'?['mastered','strengthen','correct'].includes(st):surahFilter==='review'?attention.has(s.id):st===surahFilter);
   return fits&&(!q||(`${s.id} ${s.name}`).toLowerCase().includes(q)||s.name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().includes(q));
  });
- const filters=[['review','À corriger'],['known','Apprises'],['learning','En cours'],['all','Toutes']];
+ const filters=[['all','Toutes'],['known','Apprises'],['learning','En cours'],['correct','À corriger'],['strengthen','À renforcer'],['mastered','Maîtrisées'],['none','Non commencées']];if(surahFilter==='review')filters.splice(2,0,['review','Points à revoir']);
  const pct=knownPercent().toFixed(1).replace('.',',');
  return `<div class="surah-overview card"><div class="row between"><div><span class="label">Mon évolution</span><div class="surah-counter">${knownSurahs().length} <span>/ 114 sourates</span></div></div><div class="surah-pct">${pct} %<div class="small muted" style="font-size:11px;font-family:Arial,sans-serif;text-align:right">des sourates</div></div></div><div class="progress"><div class="fill" style="width:${knownPercent().toFixed(3)}%"></div></div></div>
  ${showSurahSearch||surahSearch?`<div class="searchrow"><input class="inlineinput" placeholder="Rechercher une sourate…" id="surah-search" value="${esc(surahSearch)}"></div>`:''}
@@ -720,14 +845,14 @@ function mistakeItem(m){
  <div class="mistake-meta">${st.reported>1?st.reported+' signalements sur ce verset · ':''}${st.successfulDays?st.successfulDays+' jour(s) de récitation réussie · ':''}Noté le ${showDate(m.date)}</div>
  ${!m.resolved?`<div class="mistake-followup"><button type="button" data-action="check-mistake" data-id="${esc(m.id)}" ${st.checkedToday?'disabled':''}>${st.checkedToday?'✓ Réussi aujourd’hui':'✓ Réussi sans regarder'}</button><button class="tinybtn" data-action="delete-mistake" data-id="${esc(m.id)}">Supprimer</button></div>`:`<button class="tinybtn" data-action="delete-mistake" data-id="${esc(m.id)}">Supprimer</button>`}</div>`;
 }
-function surahDetail(id){const schedule=planFor();const due=schedule.due.filter(x=>x.id===Number(id)),upcoming=schedule.upcoming.filter(x=>x.id===Number(id));const next=due[0]||upcoming[0];const s=ss(id),mistakes=db.mistakes.filter(x=>x.surah===Number(id)).sort((a,b)=>b.date.localeCompare(a.date)),sess=db.sessions.filter(x=>x.surah===Number(id)||(x.revisions||[]).some(r=>Number(r.surah)===Number(id))).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,4);return `<button class="linkbtn" data-action="back-surah">← Toutes les sourates</button><div class="card tinted" style="margin-top:13px"><div class="label">Sourate n° ${s.id}</div><div class="big">${esc(s.name)}</div><div class="small muted" style="margin:10px 0">Quel est son état actuel ?</div><div class="statusbox">${Object.keys(STATUS).map(st=>`<button data-action="set-status" data-id="${s.id}" data-status="${st}" class="${sStatus(id)===st?'selected':''}">${esc(STATUS[st])}</button>`).join('')}</div><div class="row between" style="margin-top:13px"><button class="linkbtn" data-action="set-current" data-id="${s.id}">${db.currentSurah===id?'✓ Sourate en cours':'Définir comme sourate en cours'}</button></div>${journalSurahAllowed(id,'learn')?`<button class="btn soft full" data-action="guided-from-surah" data-id="${s.id}" style="margin-top:8px">Apprendre cette sourate</button>`:''}</div>${next?`<section class="card plan-group"><h3>Prochaine révision</h3><div class="small muted">${planLabel(next)} · ${next.due<=localToday()?'À revoir dès aujourd’hui':showDate(next.due)}</div>${due.length?`<button class="btn full" style="margin-top:10px" data-action="plan-recite" data-id="${planKey(due[0])}">Réciter et évaluer</button>`:''}</section>`:''}<div class="section-title">Versets et erreurs <small>${mistakes.filter(m=>!m.resolved).length} à revoir</small></div><div class="card">${mistakes.length?mistakes.map(mistakeItem).join(''):'<p class="small muted">Aucune erreur enregistrée pour cette sourate.</p>'}<button class="btn soft full" data-action="new-mistake" data-id="${s.id}" style="margin-top:12px">＋ Noter une erreur</button></div><div class="section-title">Dernières séances</div><div class="card">${sess.length?sess.map(x=>`<div class="listitem"><div class="row between"><strong class="small">${esc(TYPES[x.type]||x.type)}</strong><button class="tinybtn" data-action="edit-session" data-id="${x.id}">${showDate(x.date)} · Modifier</button></div><div class="small muted">${esc(x.verses||'Passage non précisé')}</div></div>`).join(''):'<p class="small muted">Pas encore de séance enregistrée.</p>'}<button class="btn full" style="margin-top:12px" data-action="new-session" data-id="${s.id}">＋ Enregistrer une séance</button></div>`}
+function surahDetail(id){const schedule=planFor();const due=schedule.due.filter(x=>x.id===Number(id)),upcoming=schedule.upcoming.filter(x=>x.id===Number(id));const next=due[0]||upcoming[0];const s=ss(id),mistakes=db.mistakes.filter(x=>x.surah===Number(id)).sort((a,b)=>b.date.localeCompare(a.date)),sess=db.sessions.filter(x=>x.surah===Number(id)||(x.revisions||[]).some(r=>Number(r.surah)===Number(id))).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,4);return `<button class="linkbtn" data-action="back-surah">← Toutes les sourates</button><div class="card tinted" style="margin-top:13px"><div class="label">Sourate n° ${s.id}</div><div class="big">${esc(s.name)}</div><div class="small muted" style="margin:10px 0">Quel est son état actuel ?</div><div class="statusbox">${Object.keys(STATUS).map(st=>`<button data-action="set-status" data-id="${s.id}" data-status="${st}" class="${sStatus(id)===st?'selected':''}">${esc(STATUS[st])}</button>`).join('')}</div><div class="row between" style="margin-top:13px"><button class="linkbtn" data-action="set-current" data-id="${s.id}">${db.currentSurah===id?'✓ Sourate en cours':'Définir comme sourate en cours'}</button></div>${journalSurahAllowed(id,'learn')?`<button class="btn soft full" data-action="v24-log-learn" data-id="${s.id}" style="margin-top:8px">Enregistrer mon apprentissage</button>`:''}</div>${next?`<section class="card plan-group"><h3>Prochaine révision</h3><div class="small muted">${planLabel(next)} · ${next.due<=localToday()?'À revoir dès aujourd’hui':showDate(next.due)}</div>${due.length?`<button class="btn full" style="margin-top:10px" data-action="plan-recite" data-id="${planKey(due[0])}">Réciter et évaluer</button>`:''}</section>`:''}<div class="section-title">Versets et erreurs <small>${mistakes.filter(m=>!m.resolved).length} à revoir</small></div><div class="card">${mistakes.length?mistakes.map(mistakeItem).join(''):'<p class="small muted">Aucune erreur enregistrée pour cette sourate.</p>'}<button class="btn soft full" data-action="new-mistake" data-id="${s.id}" style="margin-top:12px">＋ Noter une erreur</button></div><div class="section-title">Dernières séances</div><div class="card">${sess.length?sess.map(x=>`<div class="listitem"><div class="row between"><strong class="small">${esc(TYPES[x.type]||x.type)}</strong><button class="tinybtn" data-action="edit-session" data-id="${x.id}">${showDate(x.date)} · Modifier</button></div><div class="small muted">${esc(x.verses||'Passage non précisé')}</div></div>`).join(''):'<p class="small muted">Pas encore de séance enregistrée.</p>'}<button class="btn full" style="margin-top:12px" data-action="new-session" data-id="${s.id}">＋ Enregistrer une séance</button></div>`}
 function dayShift(ymd,n){const d=new Date(ymd+'T12:00:00');d.setDate(d.getDate()+n);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
 function longDate(date){return new Date(date+'T12:00:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
 function sessionCard(x,index){
  const mistakes=db.mistakes.filter(m=>m.sessionId===x.id);const words=(x.vocabIds||[]).map(id=>db.vocab.find(w=>w.id===id)).filter(Boolean);
  const line=(icon,label,detail)=>`<div class="entry-line">${ico(icon)}<div><b>${label}</b> ${detail}</div></div>`;
  const range=(from,to)=>from?` (${esc(from)}${to&&String(to)!==String(from)?'–'+esc(to):''})`:'';
- return `<article class="diary-entry"><div class="entry-banner">${ico('book')}<b>${x.reviewBlocks?.length?'Révision express':'Séance '+(index+1)}</b><button class="entry-edit" data-action="edit-session" data-id="${esc(x.id)}" aria-label="Modifier la séance">✎</button></div>
+ return `<article class="diary-entry"><div class="entry-banner">${ico('book')}<b>${x.teacherTaskId?'Programme de ma prof':x.reviewBlocks?.length?'Révision express':'Séance '+(index+1)}</b><button class="entry-edit" data-action="edit-session" data-id="${esc(x.id)}" aria-label="Modifier la séance">✎</button></div>
  ${x.learnSurah?line('book','J’ai appris :',esc(ss(x.learnSurah).name)+range(x.learnFrom,x.learnTo)):''}
  ${x.reviewBlocks?.length?line('refresh','J’ai révisé :',x.reviewBlocks.map(b=>esc(b.label||reviewSpan(b.kind,b.number)?.label||'Révision')).join(' · ')):''}
  ${x.revisions?.length?line('refresh','J’ai révisé :',x.revisions.map(r=>esc(ss(r.surah).name)+range(r.from,r.to)).join(' · ')):''}
@@ -740,7 +865,7 @@ function sessionCard(x,index){
 function sessionsPage(){
  const date=journalDate||today,entries=db.sessions.filter(s=>s.date===date).sort((a,b)=>String(a.createdAt||'').localeCompare(String(b.createdAt||'')));
  return `<div class="diary-navigation"><button type="button" class="diary-arrow" data-action="journal-prev" aria-label="Jour précédent">‹</button><label class="journal-date-control"><span>${showDate(date)}</span><input type="date" id="journal-date" value="${date}" max="${today}" aria-label="Choisir une date"></label><button type="button" class="diary-arrow" data-action="journal-next" aria-label="Jour suivant" ${date>=today?'disabled':''}>›</button></div>
- ${entries.length?entries.map(sessionCard).join(''):'<div class="empty journal-empty">Aucune séance ce jour.</div>'}<button class="btn full diary-add" data-action="quick-review">＋ Révision express</button><button class="linkbtn diary-detailed" data-action="new-session">＋ Ajouter une séance détaillée</button>${date!==today?'<button class="linkbtn today-link" data-action="journal-today">Aujourd’hui</button>':''}`;
+ ${entries.length?entries.map(sessionCard).join(''):'<div class="empty journal-empty">Aucune séance ce jour.</div>'}<button class="btn full diary-add" data-action="${date===today?'v24-log':'new-session'}">＋ Enregistrer une séance</button><div class="v24-free-links"><button class="linkbtn diary-detailed" data-action="quick-review">Révision juz’ / hizb</button><button class="linkbtn diary-detailed" data-action="new-session">Séance détaillée</button></div>${date!==today?'<button class="linkbtn today-link" data-action="journal-today">Aujourd’hui</button>':''}`;
 }
 const TIPS={531:{title:'Je bloque sur un verset',subtitle:'Méthode 5 – 3 – 1',steps:[['Lecture attentive','Lis le verset, observe les mots exacts et prends le temps de comprendre où tu bloques.'],['5 répétitions','Récite 5 fois le verset corrigé, en essayant de ne pas regarder.'],['3 enchaînements','Récite 3 fois le verset précédent, le verset difficile et le suivant.'],['1 récitation entière','Récite une fois la sourate entière sans regarder, puis reteste ce passage plus tard.']]},mix:{title:'Je confonds deux versets',subtitle:'Comparer avant de répéter',steps:[['Mettre côte à côte','Repère les deux passages dans ton mushaf.'],['Identifier la différence','Note précisément le mot, l’ordre ou la terminaison qui change.'],['Répéter séparément','Récite chaque passage 3 fois en associant ses mots distinctifs.'],['Tester sans regarder','Fais un test aléatoire sur chacun, puis vérifie demain.']]},forget:{title:'J’oublie une sourate',subtitle:'Révision ciblée',steps:[['Récitation test','Récite une fois sans regarder et note chaque blocage.'],['Correction isolée','Retravaille uniquement les passages où tu as hésité ou fait une erreur.'],['Reprise complète','Récite toute la sourate une fois.'],['Révision espacée','Refais un petit test demain, puis dans trois jours.']]},daily:{title:'Je veux mieux réviser',subtitle:'Petit rituel quotidien',steps:[['Anciennes sourates','Révise quelques sourates déjà apprises.'],['Passages fragiles','Consacre quelques minutes aux erreurs du carnet.'],['Nouveau passage','Avance dans ton objectif d’apprentissage.'],['Mini-bilan','Enregistre ta séance et ce qu’il faudra retravailler.']]}};
 function tipsPage(){let t=TIPS[tipSelected];return `<div class="notice">Choisis ton problème, applique la technique et enregistre ensuite ta séance.</div><div class="tip-tab">${Object.entries(TIPS).map(([id,v])=>`<button class="selecttip ${id===tipSelected?'active':''}" data-action="choose-tip" data-id="${id}">${esc(v.title)}</button>`).join('')}</div><div class="card" style="margin-top:15px"><div class="label">${esc(t.subtitle)}</div><h2 style="font-family:Georgia,serif;font-size:23px;font-weight:500;margin:7px 0 19px">${esc(t.title)}</h2>${t.steps.map(([title,description],i)=>`<div class="tipstep"><span class="tipnum">${i+1}</span><div><strong>${esc(title)}</strong><p>${esc(description)}</p></div></div>`).join('')}</div><button class="btn full" data-action="new-session">＋ Enregistrer ma séance de correction</button><p class="footer-note">Les conseils complètent les corrections de ta professeure.</p>`}
@@ -1021,7 +1146,7 @@ function settingsModal(){
  <div class="settings-section"><h3>Mes données</h3><div class="card"><div class="backup-indicator">${backupReminder?'⚠ ' :''}${esc(backupText)}<div class="tinyhint">Les données restent sur cet appareil. Exporte régulièrement ton fichier pour les protéger.</div></div><button class="btn full" data-action="export">↓ Exporter une sauvegarde</button><label class="btn ghost full filebtn" style="margin-top:10px">↑ Importer une sauvegarde<input id="importfile" type="file" accept=".json,application/json"></label></div></div>
  <button class="linkbtn" style="color:var(--red)" data-action="clear-all">Effacer mon carnet</button>`);
 }
-function exportData(){db.lastBackupAt=new Date().toISOString();save();let blob=new Blob([JSON.stringify({version:7,exportedAt:new Date().toISOString(),...db},null,2)],{type:'application/json'}),a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=`mon-carnet-coran-${today}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);toast('Sauvegarde téléchargée')}
+function exportData(){db.lastBackupAt=new Date().toISOString();save();let blob=new Blob([JSON.stringify({version:8,exportedAt:new Date().toISOString(),...db},null,2)],{type:'application/json'}),a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=`mon-carnet-coran-${today}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);toast('Sauvegarde téléchargée')}
 function importData(file){
  if(!file)return;
  let r=new FileReader();r.onload=()=>{
@@ -1039,7 +1164,7 @@ function importData(file){
     }
     if(!Array.isArray(v.sessions)||!Array.isArray(v.goals)||!Array.isArray(v.mistakes)||typeof v.statuses!=='object')throw Error('Format invalide');
     if(!confirm('Remplacer toutes tes données actuelles par celles de ce fichier ?'))return;
-    db={sessions:v.sessions,goals:v.goals,mistakes:v.mistakes,statuses:v.statuses||{},statusHistory:v.statusHistory||[],currentSurah:v.currentSurah||null,vocab:v.vocab||[],guided:v.guided||null,dinSeeded:true,onboarded:true,lastBackupAt:v.lastBackupAt||null,plannerStarted:/^\d{4}-\d{2}-\d{2}$/.test(v.plannerStarted||'')?v.plannerStarted:localToday(),plannerTarget:Math.min(2000,Math.max(0,Number(v.plannerTarget)||0))};
+    db={sessions:v.sessions,goals:v.goals,mistakes:v.mistakes,statuses:v.statuses||{},statusHistory:v.statusHistory||[],currentSurah:v.currentSurah||null,vocab:v.vocab||[],guided:v.guided||null,dinSeeded:true,onboarded:true,lastBackupAt:v.lastBackupAt||null,plannerStarted:/^\d{4}-\d{2}-\d{2}$/.test(v.plannerStarted||'')?v.plannerStarted:localToday(),plannerTarget:Math.min(2000,Math.max(0,Number(v.plannerTarget)||0)),teacherTasks:Array.isArray(v.teacherTasks)?v.teacherTasks.filter(t=>t&&typeof t.id==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(t.cycle||'')&&/^\d{4}-\d{2}-\d{2}$/.test(t.due||'')&&['learn','revision','correction'].includes(t.kind)&&planRange(t.surah,t.from,t.to)):[],teacherNotes:v.teacherNotes&&typeof v.teacherNotes==='object'?v.teacherNotes:{}};
     save();closeModal();nav('home');toast('Sauvegarde restaurée ✓');
   }catch(e){console.error(e);toast('Fichier JSON non reconnu')}
  };r.readAsText(file);
@@ -1208,7 +1333,7 @@ function planFor(date=localToday()){
  return {date,target,automatic:!configured,completed,selected,extra,due:all,upcoming:upcoming.sort(order),known:known.length};
 }
 function planLearning(){
- const g=guidedDefault(),current=Number(g?.surah||db.currentSurah)||null,eligible=id=>id&&['none','learning'].includes(sStatus(id));
+ const g=null,current=Number(db.currentSurah)||null,eligible=id=>id&&['none','learning'].includes(sStatus(id));
  let id=eligible(current)?current:null;
  if(!id){const known=knownSurahs().filter(s=>s.id>1);const lowest=known.length?Math.min(...known.map(s=>s.id)):115;if(lowest>2&&eligible(lowest-1))id=lowest-1;}
  if(!id)return null;
@@ -1270,6 +1395,279 @@ function planSeed(){
  db.onboarded=true;save();closeModal();nav('plan');toast('Acquis ajoutés ✓');
 }
 
+// V24 — carnet de bord accompagné. Toutes les données restent sur le navigateur.
+let programDate=localToday();
+let v24Cache={sessions:null,length:-1,ranges:new Map(),history:new Map()};
+const V24_DAYS=['Mardi','Mercredi','Jeudi','Vendredi','Samedi','Dimanche','Lundi'];
+const V24_KIND={learn:'Apprentissage',revision:'Révision',correction:'Correction'};
+const V24_RATING={correct:'Des trous',strengthen:'Quelques hésitations',mastered:'Fluide'};
+function v24Tasks(){return Array.isArray(db.teacherTasks)?db.teacherTasks:[]}
+function v24Cycle(date){const day=new Date(date+'T12:00:00').getDay();return dayShift(date,-((day+5)%7))}
+function v24CycleDates(date){const start=v24Cycle(date);return Array.from({length:7},(_,i)=>dayShift(start,i))}
+function v24TaskRange(t){return {id:Number(t.surah),from:Number(t.from),to:Number(t.to)}}
+function v24InCycle(t,cycle){return t.cycle===cycle}
+function v24Ranges(id,type,start,end){
+ if(v24Cache.sessions!==db.sessions||v24Cache.length!==db.sessions.length)v24Cache={sessions:db.sessions,length:db.sessions.length,ranges:new Map(),history:new Map()};
+ const key=[id,type==='learn'?'learn':'revision',start,end].join(':');
+ if(v24Cache.ranges.has(key))return v24Cache.ranges.get(key);
+ const all=[];
+ if(type==='learn'){
+  for(const s of db.sessions){if(s.date<start||s.date>end||Number(s.learnSurah)!==Number(id)||!s.learnFrom||!s.learnTo)continue;
+   const r=planRange(id,s.learnFrom,s.learnTo);if(r)all.push([r.from,r.to]);
+  }
+ }else{
+  if(!v24Cache.history.has(end))v24Cache.history.set(end,planHistory(end));const byDay=v24Cache.history.get(end).days.get(Number(id));if(byDay)for(const [d,rs] of byDay)if(d>=start&&d<=end)all.push(...rs);
+ }
+ const merged=planMerge(all);v24Cache.ranges.set(key,merged);return merged;
+}
+function v24TaskDone(t,date=localToday()){
+ if(date<t.cycle)return false;
+ return v24Ranges(t.surah,t.kind,t.cycle,date).some(r=>r[0]<=t.from&&r[1]>=t.to);
+}
+function v24Teacher(date=localToday()){
+ const cycle=v24Cycle(date),tasks=v24Tasks().filter(t=>v24InCycle(t,cycle)).sort((a,b)=>a.due.localeCompare(b.due)||a.id.localeCompare(b.id));
+ const done=tasks.filter(t=>v24TaskDone(t,date)),pending=tasks.filter(t=>!done.includes(t)),due=pending.filter(t=>t.due<=date),later=pending.filter(t=>t.due>date);
+ return {cycle,tasks,done,pending,due,later,notes:db.teacherNotes?.[cycle]||''};
+}
+// Verse coverage is explicit: whole learned surahs + the union of recorded learned ranges.
+function v24Coverage(){
+ const ranges=new Map();
+ for(const s of knownSurahs())ranges.set(s.id,[[1,s.verses]]);
+ for(const s of db.sessions){
+  const id=Number(s.learnSurah);if(!id||sStatus(id)==='none'||!s.learnFrom||!s.learnTo||ranges.get(id)?.some(r=>r[0]===1&&r[1]===verseCount(id)))continue;
+  const r=planRange(id,s.learnFrom,s.learnTo);if(!r)continue;
+  ranges.set(id,planMerge([...(ranges.get(id)||[]),[r.from,r.to]]));
+ }
+ const count=(id,from,to)=>(ranges.get(id)||[]).reduce((n,[a,b])=>n+Math.max(0,Math.min(b,to)-Math.max(a,from)+1),0);
+ const total=[...ranges.values()].reduce((n,rs)=>n+rs.reduce((m,[a,b])=>m+b-a+1,0),0);
+ const juz=Array.from({length:30},(_,i)=>{
+  const span=reviewSpan('juz',i+1);let full=0,learned=0;
+  for(let id=span.start[0];id<=span.end[0];id++){const from=id===span.start[0]?span.start[1]:1,to=id===span.end[0]?span.end[1]:verseCount(id);full+=to-from+1;learned+=count(id,from,to)}
+  return {number:i+1,full,learned};
+ });
+ return {total,juz,complete:juz.filter(j=>j.learned===j.full).length,active:juz.filter(j=>j.learned>0&&j.learned<j.full),ranges};
+}
+function v24Pct(n,d){return (d?100*n/d:0).toFixed(1).replace('.',',')+' %'}
+function v24Bar(n,d){return `<div class="v24-bar" role="progressbar" aria-valuenow="${Math.min(n,d)}" aria-valuemax="${d||1}"><i style="width:${d?Math.min(100,n/d*100):0}%"></i></div>`}
+function v24TeacherCovers(item,tasks,date){
+ const windows=tasks.filter(t=>t.kind!=='learn'&&Number(t.surah)===item.id&&(t.due<=date||planDayDiff(t.due,date)<=(item.status==='correct'?1:item.status==='strengthen'?3:7))).map(t=>[Number(t.from),Number(t.to)]);
+ return planMerge(windows).some(([a,b])=>a<=item.from&&b>=item.to);
+}
+// Teacher revisions use the same journal, quota and coverage as personal revisions.
+function v24Personal(date=localToday()){
+ const p=planFor(date),teacher=v24Teacher(date);
+ const reserved=new Map();
+ for(const t of teacher.due.filter(t=>t.kind!=='learn')){
+  const id=Number(t.surah);reserved.set(id,planMerge([...(reserved.get(id)||[]),[Number(t.from),Number(t.to)]]));
+ }
+ const h=planHistory(date);let teacherVerses=0;
+ for(const [id,ranges] of reserved)for(const [a,b] of ranges){
+  const already=h.days.get(id)?.get(date)||[];teacherVerses+=Math.max(0,b-a+1-already.reduce((n,[x,y])=>n+Math.max(0,Math.min(y,b)-Math.max(x,a)+1),0));
+ }
+ const due=p.due.filter(x=>!v24TeacherCovers(x,teacher.pending,date));
+ const remaining=Math.max(0,p.target-p.completed-teacherVerses),selected=[];
+ let used=0;
+ const order=(a,b)=>a.due.localeCompare(b.due)||String(a.last||'').localeCompare(String(b.last||''))||a.id-b.id||a.from-b.from;
+ const ordered=due.slice().sort(order);
+ if(remaining>0&&ordered.length){
+  // First overdue passage, then mix recent/fragile/old within the remaining amount.
+  const first=ordered[0];selected.push(first);used=planLength(first);
+  for(const group of ['recent','fragile','old']){
+   if(selected.some(x=>x.group===group))continue;
+   const x=ordered.find(x=>x.group===group&&!selected.includes(x)&&used+planLength(x)<=remaining);if(x){selected.push(x);used+=planLength(x)}
+  }
+  for(const x of ordered)if(!selected.includes(x)&&used+planLength(x)<=remaining){selected.push(x);used+=planLength(x)}
+ }
+ const groupRank={recent:0,fragile:1,old:2};
+ selected.sort((a,b)=>groupRank[a.group]-groupRank[b.group]||order(a,b));
+ return {...p,teacherVerses,selected,extra:due.filter(x=>!selected.includes(x)),due,teacherCovered:p.due.length-due.length};
+}
+// Forecast only: future plans are simulated using existing statuses, never written.
+function v24Forecast(date){
+ const now=localToday();if(date<=now||planDayDiff(date,now)>14)return {teacher:v24Teacher(date),personal:v24Personal(date)};
+ const real=db.sessions;db.sessions=[...real];
+ try{
+  for(let day=now;day<date;day=dayShift(day,1)){
+   const t=v24Teacher(day),p=v24Personal(day);
+   for(const a of t.due){
+    if(a.kind==='learn')db.sessions.push({date:day,type:'memorisation',learnSurah:a.surah,learnFrom:String(a.from),learnTo:String(a.to),revisions:[]});
+    else db.sessions.push({date:day,type:'revision',surah:a.surah,revisions:[{surah:a.surah,from:String(a.from),to:String(a.to)}]});
+   }
+   for(const x of p.selected)db.sessions.push({date:day,type:'revision',surah:x.id,revisions:[{surah:x.id,from:String(x.from),to:String(x.to)}]});
+  }
+  return {teacher:v24Teacher(date),personal:v24Personal(date)};
+ }finally{db.sessions=real}
+}
+function v24Metric(value,caption,small=''){
+ return `<div class="v24-metric"><span>${caption}</span><strong>${value}</strong>${small?`<small>${small}</small>`:''}</div>`;
+}
+function v24StatusSummary(){
+ const arr=['mastered','strengthen','correct','learning','none'].map(st=>({st,count:SURAH.filter(s=>sStatus(s.id)===st).length}));
+ return `<div class="v24-statusbar">${arr.filter(x=>x.count).map(x=>`<i class="${x.st}" style="width:${x.count/114*100}%" title="${esc(STATUS[x.st])} : ${x.count}"></i>`).join('')}</div><div class="v24-status-list">${arr.map(x=>`<button data-action="v24-filter" data-id="${x.st}"><i class="${x.st}"></i><span>${esc(STATUS[x.st])}</span><b>${x.count}</b></button>`).join('')}</div>`;
+}
+function v24TaskLabel(t){return esc(ss(t.surah).name)+' · '+planLabel(v24TaskRange(t))}
+function v24Home(){
+ const date=localToday(),c=v24Coverage(),known=knownSurahs().length,t=v24Teacher(date),p=v24Personal(date),teacherLearn=t.due.find(x=>x.kind==='learn')||t.later.find(x=>x.kind==='learn'),learn=teacherLearn?{id:teacherLearn.surah,from:teacherLearn.from,to:teacherLearn.to}:planLearning(),first=t.due[0],personal=p.selected[0];
+ const goal=db.goals.filter(g=>g.date===date);
+ return `<div class="v24-home-heading"><div><p class="v24-date">${esc(longDate(date))}</p><h2>Mon hifdh</h2></div><button class="v24-top-link" data-action="v24-juz">${ico('list')} Par juz’</button></div>
+ <section class="v24-hero"><div class="v24-hero-top"><div><div class="v24-hero-label">Sourates apprises</div><strong>${known}<small> / 114</small></strong></div><div class="v24-ring" style="--pct:${knownPercent()}%"><span>${v24Pct(known,114)}</span></div></div>
+ <div class="v24-metrics">${v24Metric(c.total.toLocaleString('fr-FR')+' / '+TOTAL_VERSES.toLocaleString('fr-FR'),'Versets mémorisés',v24Pct(c.total,TOTAL_VERSES))}${v24Metric(c.complete+' / 30','Juz’ complets',c.active.length?c.active.length+' en cours':'')}</div>${v24Bar(c.total,TOTAL_VERSES)}
+ </section>
+ <div class="v24-home-grid"><section class="card v24-card v24-today"><div class="v24-section-head"><div><span class="v24-kicker">Aujourd’hui</span><h3>Ma séance</h3></div><span class="v24-count">${p.completed}/${p.target} v.</span></div>
+ ${v24Bar(p.completed,p.target)}
+ <div class="v24-task-preview"><span class="v24-task-symbol teacher">${ico('calendar')}</span><div class="grow"><b>Programme de ma prof</b><div class="small muted">${first?v24TaskLabel(first):t.tasks.length?'Consignes du jour à jour':'Aucun programme renseigné'}</div></div>${t.due.length?`<span class="v24-count">${t.due.length}</span>`:''}</div>
+ <div class="v24-task-preview"><span class="v24-task-symbol review">${ico('refresh')}</span><div class="grow"><b>Révisions complémentaires</b><div class="small muted">${personal?esc(ss(personal.id).name)+' · '+planLabel(personal):p.extra.length?'Révisions disponibles en complément':p.teacherCovered?'Incluses dans le programme de ta prof':'À jour'}</div></div>${p.selected.length?`<span class="v24-count">${p.selected.length}</span>`:''}</div>
+ <button class="btn full" data-action="v24-today">Ouvrir mon programme ${ico('calendar')}</button><button class="btn ghost full" data-action="v24-log">＋ Enregistrer une séance</button></section>
+ <section class="card v24-card v24-current"><div class="v24-section-head"><div><span class="v24-kicker">Mémorisation</span><h3>Sourate en cours</h3></div><button class="linkbtn" data-action="change-current">Modifier</button></div>
+ ${learn?`<div class="v24-current-name">${esc(ss(learn.id).name)}</div><span class="pill">En apprentissage</span><p class="small muted">${teacherLearn?'Passage prévu par ma prof':'Prochain passage suggéré'} : v. ${learn.from}–${learn.to}</p><button class="btn soft full" data-action="${teacherLearn?'v24-task-record':'v24-log-learn'}" data-id="${teacherLearn?esc(teacherLearn.id):learn.id}">Noter mon apprentissage</button>`:`<p class="small muted">Sélectionne ta sourate actuelle.</p><button class="btn ghost full" data-action="change-current">Choisir une sourate</button>`}
+ <div class="v24-mini-divider"></div><div class="v24-section-head"><h3>Cette semaine</h3><span class="small muted">Régularité</span></div>${weekTracker().replace('<div class="section-title">Cette semaine</div>','')}</section></div>
+ ${!known?`<section class="card v24-card"><h3>Mes acquis</h3><button class="btn ghost full" data-action="setup-acquis">Choisir mes sourates apprises</button><button class="linkbtn" data-action="plan-yasmin">Renseigner mes acquis actuels (Yasmin)</button></section>`: ''}<section class="card v24-card"><div class="v24-section-head"><h3>État de mes sourates</h3><button class="linkbtn" data-nav="surahs">Voir toutes</button></div>${v24StatusSummary()}</section>
+ ${goal.length?`<details class="card v24-card v24-details"><summary>Mes objectifs et rappels existants (${goal.length})</summary>${goal.map(g=>`<label class="task ${g.done?'done':''}"><input class="tick" type="checkbox" data-goal="${esc(g.id)}" ${g.done?'checked':''}><span class="tasktext grow">${esc(g.text)}</span><button type="button" class="goal-remove" data-action="delete-goal" data-id="${esc(g.id)}" aria-label="Supprimer l’objectif">×</button></label>`).join('')}</details>`:''}
+ `;
+}
+function v24Juz(){
+ const c=v24Coverage();
+ modal('Ma progression par juz’',`<div class="v24-section-head"><b>${c.complete} / 30 juz’ complets</b><span class="small muted">${v24Pct(c.total,TOTAL_VERSES)} des versets</span></div><p class="small muted">Les sourates apprises et les passages mémorisés du journal sont comptabilisés. Les portions sans historique précis ne sont pas inventées.</p><div class="v24-juz-list">${c.juz.slice().reverse().map(j=>`<div class="v24-juz-row"><div class="row between"><b>Juz’ ${j.number}${j.number===30?' · ‘Amma':j.number===29?' · Tabarak':''}</b><span class="pill ${j.learned===j.full?'green':j.learned?'':'gray'}">${j.learned===j.full?'Complet':v24Pct(j.learned,j.full)}</span></div>${v24Bar(j.learned,j.full)}<div class="small muted">${j.learned} / ${j.full} versets</div></div>`).join('')}</div>`);
+}
+function v24TaskRow(t,date,interactive=true){
+ const done=v24TaskDone(t,date),future=date>localToday(),label=V24_KIND[t.kind]||'Révision';
+ return `<div class="v24-program-row ${done?'is-done':''}"><span class="v24-check ${done?'done':''}">${done?'✓':ico(t.kind==='learn'?'book':'refresh')}</span><div class="grow"><b>${v24TaskLabel(t)}</b><div class="small muted">${label} · ${done?'Terminé':t.due<date?'À rattraper':showDate(t.due)}</div></div>${interactive&&!done&&!future?`<button class="btn smallbtn" data-action="v24-task-record" data-id="${esc(t.id)}">${t.kind==='learn'?'Noter':'Réciter'}</button>`:''}</div>`;
+}
+function v24PersonalRow(x,date){
+ return `<div class="v24-program-row"><span class="v24-check ${x.status==='correct'?'alert':''}">${ico(x.group==='fragile'?'target':'refresh')}</span><div class="grow"><b>${esc(ss(x.id).name)}</b><div class="small muted">${planLabel(x)} · ${esc(x.reason)}</div>${x.errors?.length?`<small class="plan-error">Versets à surveiller : ${x.errors.map(m=>m.verse?esc(m.verse):'note').join(', ')}</small>`:''}</div>${date===localToday()?`<button class="btn smallbtn ghost" data-action="plan-recite" data-id="${planKey(x)}">Réciter</button>`:''}</div>`;
+}
+function v24Program(){
+ const now=localToday(),date=programDate||now,cycle=v24Cycle(date),dates=v24CycleDates(date),future=date>now,past=date<now,forecast=future?v24Forecast(date):null;
+ const actual=v24Teacher(date),t=future?forecast.teacher:actual,p=future?forecast.personal:v24Personal(date),all=v24Teacher(now),title=cycle===v24Cycle(now)?'Cette semaine':showDate(cycle)+' – '+showDate(dayShift(cycle,6));
+ const currentWeek=cycle===v24Cycle(now),weekTasks=v24Tasks().filter(t=>t.cycle===cycle),weekDone=weekTasks.filter(x=>v24TaskDone(x,now)).length;
+ const dayTeacher=past?actual.tasks.filter(x=>x.due===date):[...t.due,...t.done.filter(x=>x.due===date)];
+ const dayRecorded=db.sessions.filter(s=>s.date===date);
+ const next=planLearning();
+ const carry=!past&&!future&&currentWeek?v24Tasks().filter(x=>x.cycle===dayShift(cycle,-7)&&!v24TaskDone(x,now)):[];
+ return `<div class="v24-section-head v24-program-title"><div><p class="v24-date">${esc(longDate(date))}</p><h2>${esc(planMode(date))}</h2></div><button class="linkbtn" data-action="v24-today">Aujourd’hui</button></div>
+ <section class="card v24-card v24-week"><div class="row between"><button class="iconbtn" data-action="v24-prev-week" aria-label="Semaine précédente">‹</button><div class="v24-week-title"><b>${title}</b><span>${showDate(cycle)} – ${showDate(dayShift(cycle,6))}</span></div><button class="iconbtn" data-action="v24-next-week" aria-label="Semaine suivante">›</button></div>
+ <div class="v24-calendar">${dates.map((d,i)=>{const assigned=weekTasks.filter(x=>x.due===d),done=assigned.length&&assigned.every(x=>v24TaskDone(x,now)),practised=db.sessions.some(s=>s.date===d);return `<button data-action="v24-day" data-id="${d}" class="${d===date?'selected':''} ${d===now?'today':''}" aria-pressed="${d===date}"><span>${['Ma','Me','Je','Ve','Sa','Di','Lu'][i]}</span><b>${d.slice(-2)}</b><i class="${done||practised?'done':assigned.length?'assigned':''}"></i></button>`}).join('')}</div>
+ <div class="v24-week-foot"><span>Consignes réalisées</span><b>${weekDone} / ${weekTasks.length}</b></div>${v24Bar(weekDone,weekTasks.length)}
+ </section>
+ <section class="card v24-card v24-teacher"><div class="v24-section-head"><div><span class="v24-kicker">Priorité</span><h3>Programme de ma prof</h3></div><button class="linkbtn" data-action="v24-teacher-edit">Modifier</button></div>
+ ${actual.notes?`<div class="v24-note">${esc(actual.notes)}</div>`:''}
+ ${!weekTasks.length?`<p class="small muted">Renseigne les consignes du cours de lundi. L’application peut répartir les passages jusqu’au prochain cours.</p><button class="btn full" data-action="v24-task-add">＋ Ajouter une consigne</button>`:dayTeacher.length?dayTeacher.map(x=>v24TaskRow(x,date,!past)).join(''):'<p class="small muted">Aucune consigne à faire pour ce jour.</p>'}
+ ${weekTasks.length?`<button class="btn ghost full" data-action="v24-task-add">＋ Ajouter une consigne</button><details class="v24-details"><summary>Toutes les consignes · ${weekTasks.length}</summary>${weekTasks.slice().sort((a,b)=>a.due.localeCompare(b.due)).map(x=>`<div class="v24-assignment"><div class="grow"><b>${v24TaskLabel(x)}</b><small>${V24_KIND[x.kind]} · ${showDate(x.due)} ${v24TaskDone(x,now)?' · ✓':''}</small></div><button class="tinybtn" data-action="v24-task-edit" data-id="${esc(x.id)}">Modifier</button><button class="iconbtn" data-action="v24-task-delete" data-id="${esc(x.id)}" aria-label="Supprimer cette consigne">×</button></div>`).join('')}</details>`:''}
+ ${carry.length?`<details class="v24-details"><summary>Consignes du cours précédent non terminées (${carry.length})</summary>${carry.map(x=>v24TaskRow(x,date,true)).join('')}</details>`:''}
+ </section>
+ ${past?`<section class="card v24-card"><h3>Séances du ${showDate(date)}</h3>${dayRecorded.length?`<p class="small muted">${dayRecorded.length} séance(s) enregistrée(s).</p><button class="btn ghost full" data-action="v24-journal-day" data-id="${date}">Voir le journal</button>`:'<p class="small muted">Aucune séance enregistrée.</p>'}</section>`:`<section class="card v24-card"><div class="v24-section-head"><div><span class="v24-kicker">En complément</span><h3>Révision personnelle</h3></div><button class="linkbtn" data-action="plan-settings">Réglages</button></div>
+ <div class="v24-week-foot"><span>${future?'Objectif indicatif de révision':'Versets révisés aujourd’hui'}</span><b>${future?p.target:p.completed+' / '+p.target}</b></div>${!future?v24Bar(p.completed,p.target):''}
+ ${p.teacherCovered?`<p class="small muted">${p.teacherCovered} passage${p.teacherCovered>1?'s':''} déjà prévu${p.teacherCovered>1?'s':''} dans le programme de ta prof.</p>`:''}
+ ${['recent','fragile','old'].map(g=>{const list=p.selected.filter(x=>x.group===g);return list.length?`<div class="v24-subhead">${{recent:'Sabqi · révisions récentes',fragile:'Corrections · passages fragiles',old:'Manzil · ancien hifdh'}[g]}</div>${list.map(x=>v24PersonalRow(x,date)).join('')}`:''}).join('')}
+ ${!p.selected.length?`<p class="small muted">${p.teacherVerses?'Priorité au programme de ta prof.':p.extra.length?'Objectif de révision atteint.':p.known?'Aucune révision complémentaire prévue.':'Renseigne tes sourates apprises pour démarrer.'}</p>`:''}
+ ${!p.known?`<button class="btn ghost full" data-action="setup-acquis">Choisir mes sourates apprises</button><button class="linkbtn" data-action="plan-yasmin">Renseigner mes acquis actuels (Yasmin)</button>`:''}
+ ${p.extra.length?`<details class="v24-details"><summary>${p.extra.length} autres passages à répartir</summary>${p.extra.map(x=>v24PersonalRow(x,date)).join('')}</details>`:''}
+ ${future?'<p class="tinyhint">Prévision indicative : le vrai planning évolue après chaque récitation.</p>':''}</section>`}
+ ${!past&&!future?`<section class="card v24-card v24-free"><div class="v24-section-head"><h3>Séance libre</h3></div><button class="btn full" data-action="v24-log">＋ Enregistrer une séance</button><div class="v24-free-links"><button class="linkbtn" data-action="quick-review">Un juz’ ou un hizb</button><button class="linkbtn" data-action="new-session">Journal détaillé</button></div></section>`:''}
+ `;
+}
+function v24TeacherEdit(){
+ const cycle=v24Cycle(programDate),note=db.teacherNotes?.[cycle]||'';
+ modal('Consignes de ma prof',`<form id="teacher-notes"><p class="small muted">Semaine du ${showDate(cycle)} au ${showDate(dayShift(cycle,6))}</p><div class="field"><label for="teacher-note">Consignes générales (facultatif)</label><textarea id="teacher-note" placeholder="Ce que ma prof m’a demandé…">${esc(note)}</textarea></div><button class="btn full" type="submit">Enregistrer</button></form>`);
+ document.querySelector('#teacher-notes').onsubmit=e=>{e.preventDefault();db.teacherNotes={...(db.teacherNotes||{}),[cycle]:document.querySelector('#teacher-note').value.trim()};save();closeModal();render();toast('Consignes enregistrées ✓')};
+}
+function v24AutoDays(cycle,kind){
+ const days=v24CycleDates(cycle),now=localToday();
+ let allowed=days.filter((d,i)=>kind==='learn'?[0,1,2,4].includes(i):i!==6);
+ allowed=allowed.filter(d=>d>=now);
+ if(!allowed.length)allowed=[days[6]];
+ return allowed;
+}
+function v24TaskModal(id=null){
+ const old=v24Tasks().find(t=>t.id===id),now=localToday();
+ const current=v24Cycle(programDate||now),next=dayShift(current,7),cycle=old?.cycle||(new Date(now+'T12:00:00').getDay()===1&&programDate===now?next:current),days=v24CycleDates(cycle),kind=old?.kind||'revision';
+ modal(old?'Modifier une consigne':'Ajouter une consigne',`<form id="teacher-form"><div class="field"><label for="teacher-cycle">Semaine du programme</label><input id="teacher-cycle" type="date" value="${cycle}" required></div><div class="field"><label for="teacher-kind">Type de travail</label><select id="teacher-kind">${Object.entries(V24_KIND).map(([k,v])=>`<option value="${k}" ${k===kind?'selected':''}>${v}</option>`).join('')}</select></div><div class="field"><label for="teacher-surah">Sourate</label><select id="teacher-surah" required>${surahOptions(old?.surah)}</select></div>
+ ${!old?`<div class="field"><label for="teacher-until">Jusqu’à une autre sourate (facultatif)</label><select id="teacher-until">${surahOptions(null)}</select><div class="tinyhint">Pour une série entière de sourates, sans saisir chaque passage.</div></div>`:''}
+ <div class="fieldline" id="teacher-range"><div class="field"><label for="teacher-from">Du verset</label><input id="teacher-from" type="number" min="1" value="${old?.from||''}" placeholder="1"></div><div class="field"><label for="teacher-to">Au verset</label><input id="teacher-to" type="number" min="1" value="${old?.to||''}" placeholder="Fin de sourate"></div></div>
+ <div class="field"><label for="teacher-day">À faire</label><select id="teacher-day"><option value="auto" ${!old?'selected':''}>Répartir automatiquement</option>${days.map((d,i)=>`<option value="${d}" ${old?.due===d?'selected':''}>${V24_DAYS[i]} ${showDate(d)}</option>`).join('')}</select></div><div class="tinyhint">Les longues consignes sont réparties sur les jours disponibles. Tu peux aussi choisir un jour précis.</div><button class="btn full" type="submit" style="margin-top:12px">Enregistrer la consigne</button></form>`);
+ const form=document.querySelector('#teacher-form'),su=form.querySelector('#teacher-surah'),until=form.querySelector('#teacher-until'),from=form.querySelector('#teacher-from'),to=form.querySelector('#teacher-to'),week=form.querySelector('#teacher-cycle'),day=form.querySelector('#teacher-day');
+ const refresh=()=>{const max=verseCount(su.value),multiple=Number(until?.value)&&Number(until.value)!==Number(su.value);form.querySelector('#teacher-range').hidden=!!multiple;from.disabled=to.disabled=!max||multiple;from.max=to.max=max||1;if(max){from.placeholder='1';to.placeholder=String(max)}};
+ su.addEventListener('change',()=>{from.value='';to.value='';refresh()});until?.addEventListener('change',refresh);refresh();
+ week.addEventListener('change',()=>{if(!week.value)return;week.value=v24Cycle(week.value);day.innerHTML='<option value="auto">Répartir automatiquement</option>'+v24CycleDates(week.value).map((d,i)=>`<option value="${d}">${V24_DAYS[i]} ${showDate(d)}</option>`).join('')});
+ form.onsubmit=e=>{
+  e.preventDefault();const cycle=v24Cycle(week.value),id=Number(su.value),last=Number(until?.value)||id,kind=form.querySelector('#teacher-kind').value,choice=day.value;if(!id||!verseCount(last)||!week.value||!V24_KIND[kind])return;
+  const entries=[];
+  if(id!==last){const step=id<last?1:-1;for(let n=id;;n+=step){entries.push({surah:n,from:1,to:verseCount(n)});if(n===last)break}}
+  else {const r=planRange(id,from.value,to.value);if(!r){toast('Vérifie les versets');return}entries.push({surah:id,from:r.from,to:r.to})}
+  const pool=v24Tasks().filter(t=>t.id!==old?.id),allowed=v24AutoDays(cycle,kind);
+  const load=new Map(allowed.map(d=>[d,pool.filter(x=>x.due===d).reduce((sum,x)=>sum+(x.to-x.from+1)*(x.kind==='learn'?3:1),0)]));
+  const result=[];
+  // Contiguous learning portions are ordered; revisions balance load across the week.
+  for(const a of entries){
+   const chunk=choice==='auto'?(kind==='learn'?5:60):a.to-a.from+1;
+   for(let f=a.from;f<=a.to;f+=chunk){
+    const end=Math.min(a.to,f+chunk-1);
+    let when=choice;
+    if(choice==='auto'){
+     const list=kind==='learn'?allowed.filter(d=>!result.length||d>=result.at(-1).due):allowed;
+     when=[...list].sort((a,b)=>(load.get(a)||0)-(load.get(b)||0)||a.localeCompare(b))[0]||allowed.at(-1);
+     load.set(when,(load.get(when)||0)+(end-f+1)*(kind==='learn'?3:1));
+    }
+    result.push({id:old&&result.length===0?old.id:uid(),cycle,kind,surah:a.surah,from:f,to:end,due:when});
+   }
+  }
+  db.teacherTasks=[...pool,...result];save();closeModal();programDate=cycle===v24Cycle(now)?now:cycle;nav('plan');toast(result.length+' passage'+(result.length>1?'s':'')+' programmé'+(result.length>1?'s':'')+' ✓');
+ };
+}
+// Single-screen recording: the common path does not require the full journal form.
+function v24LogModal(opts={}){
+ const task=opts.task||null,learn=opts.kind==='learn',initialKind=task?.kind||opts.kind||'revision';
+ const id=Number(task?.surah||opts.id||(!learn?0:db.currentSurah)||0),range=task?{from:task.from,to:task.to}:learn&&id?suggestedRange(id):{from:1,to:id?verseCount(id):''};
+ modal(task?'Bilan · programme de ma prof':'Enregistrer ma séance',`<form id="v24-log-form">
+ ${task?`<div class="v24-log-title"><b>${v24TaskLabel(task)}</b><span>${V24_KIND[task.kind]}</span></div>`:`<div class="v24-segment"><label><input type="radio" name="v24-log-kind" value="revision" ${initialKind!=='learn'?'checked':''}>Révision</label><label><input type="radio" name="v24-log-kind" value="learn" ${initialKind==='learn'?'checked':''}>Apprentissage</label></div><div class="field"><label for="v24-log-surah">Sourate</label><select id="v24-log-surah" required>${surahOptions(id)}</select></div><div class="fieldline"><div class="field"><label for="v24-log-from">Du verset</label><input type="number" min="1" id="v24-log-from" value="${range.from||''}" required></div><div class="field"><label for="v24-log-to">Au verset</label><input type="number" min="1" id="v24-log-to" value="${range.to||''}" required></div></div>`}
+ <div id="v24-quality"><p class="v24-kicker">Comment s’est passée ta récitation ?</p><div class="v24-rating-grid">${Object.entries(V24_RATING).map(([k,v])=>`<label class="${k}"><input type="radio" name="v24-rating" value="${k}"><span>${esc(v)}</span></label>`).join('')}</div></div>
+ <div id="v24-learn-confirm" hidden><label class="v24-simple-check"><input class="tick" type="checkbox" id="v24-learned" checked> J’ai mémorisé ce passage</label><p class="small muted">Il sera inclus dans les répétitions espacées.</p></div>
+ <details class="v24-details"><summary>Ajouter une note ou une erreur</summary><div class="field"><label for="v24-error">Verset(s) à corriger (facultatif)</label><input id="v24-error" placeholder="Ex. : 3, 5"></div><div class="field"><label for="v24-note">Note</label><textarea id="v24-note" placeholder="Transition, hésitation, remarque…"></textarea></div></details><button class="btn full" type="submit" style="margin-top:14px">Enregistrer ✓</button></form>`);
+ const form=document.querySelector('#v24-log-form'),selector=form.querySelector('#v24-log-surah'),f=form.querySelector('#v24-log-from'),end=form.querySelector('#v24-log-to');
+ const kind=()=>task?.kind||form.querySelector('input[name="v24-log-kind"]:checked')?.value||'revision';
+ const refresh=(reset=false)=>{
+  const learning=kind()==='learn',sid=Number(selector?.value)||id;form.querySelector('#v24-quality').hidden=learning;form.querySelector('#v24-learn-confirm').hidden=!learning;
+  form.querySelectorAll('input[name="v24-rating"]').forEach(x=>x.required=!learning);
+  if(selector){f.disabled=end.disabled=!sid;f.max=end.max=verseCount(sid)||1;if(reset&&sid){const r=learning?suggestedRange(sid):{from:1,to:verseCount(sid)};f.value=r.from;end.value=r.to}}
+ };
+ selector?.addEventListener('change',()=>refresh(true));form.querySelectorAll('input[name="v24-log-kind"]').forEach(x=>x.addEventListener('change',()=>refresh(true)));refresh();
+ form.onsubmit=e=>{
+  e.preventDefault();const mode=kind(),sid=task?Number(task.surah):Number(selector.value),a=task?Number(task.from):Number(f.value),b=task?Number(task.to):Number(end.value),r=planRange(sid,a,b);if(!r||!a||!b){toast('Vérifie les versets');return}
+  if(mode==='learn'&&!form.querySelector('#v24-learned').checked){toast('Confirme le passage mémorisé ou annule');return}
+  const day=localToday(),recId=uid(),verse=form.querySelector('#v24-error').value.trim(),note=form.querySelector('#v24-note').value.trim(),raw=form.querySelector('input[name="v24-rating"]:checked')?.value,status=sStatus(sid);
+  if(verse&&!validateVerseText(verse,sid)){toast('Vérifie les numéros de verset');return}
+  if(mode!=='learn'&&!raw){toast('Sélectionne ton niveau de récitation');return}
+  const rating=raw==='mastered'&&verse?'strengthen':raw;
+  const learning=mode==='learn';
+  db.sessions.push({id:recId,date:day,type:learning?'memorisation':mode==='correction'?'revision':'revision',surah:sid,learnSurah:learning?sid:null,learnFrom:learning?String(a):'',learnTo:learning?String(b):'',learnNotes:learning?note:'',revisions:learning?[]:[{surah:sid,from:String(a),to:String(b)}],reviseNotes:learning?'':note,notes:note,attention:'',verses:learning?a+'–'+b:'',duration:null,vocabIds:[],...(learning?{}:{plannerRating:rating}),...(task?{teacherTaskId:task.id}:{}),createdAt:new Date().toISOString()});
+  if(verse)db.mistakes.push({id:uid(),sessionId:recId,date:day,surah:sid,verse,note:note||'Passage à retravailler',resolved:false,successDates:[]});
+  if(learning){
+   if(!PLANNER_INTERVALS[status]){db.currentSurah=sid;if(status==='none')updateStatus(sid,'learning');
+    const cov=v24Coverage().ranges.get(sid)||[];if(cov.some(([x,y])=>x===1&&y===verseCount(sid)))updateStatus(sid,'strengthen');
+   }
+  }else if(PLANNER_INTERVALS[status]){
+   if(a===1&&b===verseCount(sid)&&status!==rating)updateStatus(sid,rating);
+   else if(PLANNER_INTERVALS[rating]<PLANNER_INTERVALS[status])updateStatus(sid,rating);
+  }
+  save();closeModal();render();toast('Séance enregistrée · progression actualisée ✓');
+ };
+}
+function v24Action(a,id){
+ if(a==='v24-today'){programDate=localToday();nav('plan');return}
+ if(a==='v24-day'){programDate=id;render();return}
+ if(a==='v24-prev-week'||a==='v24-next-week'){programDate=dayShift(programDate,a==='v24-prev-week'?-7:7);render();return}
+ if(a==='v24-juz'){v24Juz();return}
+ if(a==='v24-filter'){surahFilter=id;nav('surahs');return}
+ if(a==='v24-task-add'){v24TaskModal();return}
+ if(a==='v24-task-edit'){v24TaskModal(id);return}
+ if(a==='v24-task-delete'){if(confirm('Supprimer cette consigne ? Les séances effectuées seront conservées.')){db.teacherTasks=v24Tasks().filter(t=>t.id!==id);save();render()}return}
+ if(a==='v24-teacher-edit'){v24TeacherEdit();return}
+ if(a==='v24-task-record'){const t=v24Tasks().find(t=>t.id===id);if(t)v24LogModal({task:t});return}
+ if(a==='v24-log'){v24LogModal();return}
+ if(a==='v24-log-learn'){v24LogModal({kind:'learn',id:Number(id)});return}
+ if(a==='v24-journal-day'){journalDate=id;nav('sessions');return}
+}
+
 document.addEventListener('change',e=>{if(e.target.id==='guided-surah'){const id=Number(e.target.value);if(id)setGuided(newGuided(id));else{db.guided=null;save();render()}return}if(['guided-read','guided-listen','guided-from','guided-to'].includes(e.target.id))prepChange();});
 document.addEventListener('input',e=>{if(e.target.id==='guided-note'&&db.guided){db.guided.note=e.target.value;save();}});
 
@@ -1281,7 +1679,7 @@ if(el.id==='q-number'){updateQuickLabel();return}if(el.id==='journal-date'){jour
 document.addEventListener('input',ev=>{if(ev.target.id==='s-date'||ev.target.id==='q-date'){
  const i=ev.target;const digits=i.value.replace(/\D/g,'').slice(0,8);i.value=digits.slice(0,2)+(digits.length>2?'/'+digits.slice(2,4):'')+(digits.length>4?'/'+digits.slice(4):'');return;
 }if(ev.target.id==='surah-search'){surahSearch=ev.target.value;let start=ev.target.selectionStart;render();let el=document.querySelector('#surah-search');el.focus();el.setSelectionRange(start,start)}else if(ev.target.id==='session-search'){sessionFilter=ev.target.value;let start=ev.target.selectionStart;render();let el=document.querySelector('#session-search');el.focus();el.setSelectionRange(start,start)}else if(ev.target.id==='vocab-search'){vocabSearch=ev.target.value;let start=ev.target.selectionStart;render();let el=document.querySelector('#vocab-search');el.focus();el.setSelectionRange(start,start)}});
-document.addEventListener('click',ev=>{let btn=ev.target.closest('[data-action],[data-nav]');if(!btn){if(ev.target.id==='modalwrap')closeModal();return}if(btn.dataset.nav){if(document.querySelector('#modalwrap').classList.contains('session-screen')){if(!confirm('Quitter cette séance sans enregistrer ?'))return;closeModal()}nav(btn.dataset.nav);return}let a=btn.dataset.action,id=btn.dataset.id;if(a==='plan-recite'){planRecite(id);return}if(a==='plan-settings'){planSettings();return}if(a==='plan-yasmin'){planSeed();return}if(a==='plan-learn'){guideAction('guided-from-surah',id);return}if(a==='go-home'){scrollMemory.home=0;nav('home');return}if(a?.startsWith('guided-')){guideAction(a,id);return}if(a==='quick-review'){closeMenu();quickReviewModal();return}if(a==='setup-acquis'){closeMenu();showWelcome();return}if(a==='setup-skip'){db.onboarded=true;save();closeModal();return}if(a==='quick-last'){const recent=db.sessions.filter(s=>s.reviewBlocks?.length).sort((x,y)=>String(y.createdAt||y.date).localeCompare(String(x.createdAt||x.date)))[0]?.reviewBlocks?.[0];if(recent){setQuickKind(recent.kind);const el=document.querySelector('#q-number');el.value=String(recent.number);updateQuickLabel();}return}if(a==='surahs-review'||a==='surahs-known'){surahFilter=a==='surahs-review'?'review':'known';nav('surahs');return}if(a==='quick-kind'){setQuickKind(btn.dataset.kind);return}if(a==='open-surah-from-home'){nav('surahs');rememberScroll();selectedSurah=Number(id);render();window.scrollTo({top:0,behavior:'instant'});return}if(a==='nav-session'){closeMenu();if(!document.querySelector('#modalwrap').classList.contains('session-screen')){journalDate=today;sessionModal();}return}if(a==='show-search'){showSurahSearch=!showSurahSearch;if(!showSurahSearch)surahSearch='';render();document.querySelector('#surah-search')?.focus();return}if(a==='filter-surah'){surahFilter=id;render();return}if(a==='home-known'||a==='home-review'){surahFilter=a==='home-known'?'known':'review';nav('surahs');return}if(a==='goals-today'){goalDate=today;render();return}if(a==='home-goal-date'){modal('Date des objectifs',`<form id="goals-date-form"><div class="field"><label for="pick-goal-date">Date</label><input type="date" id="pick-goal-date" required value="${goalDate}"></div></form>`);document.querySelector('#goals-date-form').onsubmit=e=>{e.preventDefault();goalDate=document.querySelector('#pick-goal-date').value;closeModal();render()};return}if(a==='close-modal'){closeModal();return}if(a==='submit-modal'){const form=document.querySelector('#modalbody form');if(form)form.requestSubmit();return}if(a==='settings'){closeMenu();settingsModal();return}if(a==='open-menu'){openMenu();return}if(a==='close-menu'){closeMenu();return}if(a==='add-rev'){document.querySelector('#session-revisions').insertAdjacentHTML('beforeend',sessionRevRow());return}
+document.addEventListener('click',ev=>{let btn=ev.target.closest('[data-action],[data-nav]');if(!btn){if(ev.target.id==='modalwrap')closeModal();return}if(btn.dataset.nav){if(document.querySelector('#modalwrap').classList.contains('session-screen')){if(!confirm('Quitter cette séance sans enregistrer ?'))return;closeModal()}if(btn.dataset.nav==='plan')programDate=localToday();nav(btn.dataset.nav);return}let a=btn.dataset.action,id=btn.dataset.id;if(a?.startsWith('v24-')){v24Action(a,id);return}if(a==='plan-recite'){planRecite(id);return}if(a==='plan-settings'){planSettings();return}if(a==='plan-yasmin'){planSeed();return}if(a==='plan-learn'){guideAction('guided-from-surah',id);return}if(a==='go-home'){scrollMemory.home=0;nav('home');return}if(a?.startsWith('guided-')){guideAction(a,id);return}if(a==='quick-review'){closeMenu();quickReviewModal();return}if(a==='setup-acquis'){closeMenu();showWelcome();return}if(a==='setup-skip'){db.onboarded=true;save();closeModal();return}if(a==='quick-last'){const recent=db.sessions.filter(s=>s.reviewBlocks?.length).sort((x,y)=>String(y.createdAt||y.date).localeCompare(String(x.createdAt||x.date)))[0]?.reviewBlocks?.[0];if(recent){setQuickKind(recent.kind);const el=document.querySelector('#q-number');el.value=String(recent.number);updateQuickLabel();}return}if(a==='surahs-review'||a==='surahs-known'){surahFilter=a==='surahs-review'?'review':'known';nav('surahs');return}if(a==='quick-kind'){setQuickKind(btn.dataset.kind);return}if(a==='open-surah-from-home'){nav('surahs');rememberScroll();selectedSurah=Number(id);render();window.scrollTo({top:0,behavior:'instant'});return}if(a==='nav-session'){closeMenu();if(!document.querySelector('#modalwrap').classList.contains('session-screen')){journalDate=today;sessionModal();}return}if(a==='show-search'){showSurahSearch=!showSurahSearch;if(!showSurahSearch)surahSearch='';render();document.querySelector('#surah-search')?.focus();return}if(a==='filter-surah'){surahFilter=id;render();return}if(a==='home-known'||a==='home-review'){surahFilter=a==='home-known'?'known':'review';nav('surahs');return}if(a==='goals-today'){goalDate=today;render();return}if(a==='home-goal-date'){modal('Date des objectifs',`<form id="goals-date-form"><div class="field"><label for="pick-goal-date">Date</label><input type="date" id="pick-goal-date" required value="${goalDate}"></div></form>`);document.querySelector('#goals-date-form').onsubmit=e=>{e.preventDefault();goalDate=document.querySelector('#pick-goal-date').value;closeModal();render()};return}if(a==='close-modal'){closeModal();return}if(a==='submit-modal'){const form=document.querySelector('#modalbody form');if(form)form.requestSubmit();return}if(a==='settings'){closeMenu();settingsModal();return}if(a==='open-menu'){openMenu();return}if(a==='close-menu'){closeMenu();return}if(a==='add-rev'){document.querySelector('#session-revisions').insertAdjacentHTML('beforeend',sessionRevRow());return}
 if(a==='add-correction'){
  const candidates=[...document.querySelectorAll('[data-rev-surah]')].map(el=>Number(el.value)).concat(Number(document.querySelector('#s-learn-surah')?.value));
  const surah=candidates.find(id=>id&&journalSurahAllowed(id,'revise'))||null;
@@ -1301,10 +1699,10 @@ if(a==='remove-session-word'){btn.closest('[data-word-row]')?.remove();return}
 if(a==='journal-prev'){journalDate=dayShift(journalDate,-1);render();return}
 if(a==='journal-next'){if(journalDate<today)journalDate=dayShift(journalDate,1);render();return}
 if(a==='journal-today'){journalDate=today;render();return}
-if(a==='toggle-known-surahs'){surahFilter=surahFilter==='known'?'all':'known';render();return}if(a==='new-word'){wordModal(null);return}if(a==='edit-word'){wordModal(id);return}if(a==='vocab-filter'){vocabFilter=id;render();return}if(a==='toggle-word'){let w=db.vocab.find(x=>x.id===id);if(w){w.known=!w.known;save();render();toast(w.known?'Mot marqué comme connu':'Mot remis à réviser')}return}if(a==='delete-word'){if(confirm('Supprimer ce mot du lexique ?')){db.vocab=db.vocab.filter(x=>x.id!==id);save();render()}return}if(a==='change-current'){currentModal();return}if(a==='add-goal'){goalModal();return}if(a==='new-session'){sessionModal(null,id?Number(id):null);return}if(a==='edit-session'){const target=db.sessions.find(x=>x.id===id);if(target?.reviewBlocks?.length)quickReviewModal(id);else sessionModal(id);return}if(a==='new-mistake'){mistakeModal(id);return}if(a==='set-current'){db.currentSurah=Number(id);if(sStatus(id)==='none')updateStatus(id,'learning');save();render();toast('Sourate en cours définie');return}if(a==='set-status'){updateStatus(id,btn.dataset.status);render();toast('Statut mis à jour');return}if(a==='open-surah'){rememberScroll();selectedSurah=Number(id);render();window.scrollTo({top:0,behavior:'instant'});return}if(a==='back-surah'){rememberScroll();selectedSurah=null;render();restoreScroll('surahs');return}if(a==='choose-tip'){tipSelected=id;render();return}if(a==='export'){exportData();return}if(a==='delete-goal'){if(confirm('Supprimer cet objectif ?')){db.goals=db.goals.filter(x=>x.id!==id);save();render()}return}if(a==='delete-session'){if(confirm('Supprimer cette séance et les erreurs qui y sont liées ?')){db.sessions=db.sessions.filter(x=>x.id!==id);db.mistakes=db.mistakes.filter(x=>x.sessionId!==id);save();render();toast('Séance supprimée')}return}if(a==='check-mistake'){const m=db.mistakes.find(x=>x.id===id);if(m){m.successDates=m.successDates||[];if(!m.successDates.includes(today)){m.successDates.push(today);save();render();toast('Récitation réussie aujourd’hui ✓')}}return}if(a==='delete-mistake'){if(confirm('Supprimer cette erreur du carnet ?')){db.mistakes=db.mistakes.filter(x=>x.id!==id);save();render()}return}if(a==='toggle-mistake'||a==='resolve-mistake'){let m=db.mistakes.find(x=>x.id===id);if(m){m.resolved=!m.resolved;m.resolvedAt=m.resolved?today:null;save();render();toast(m.resolved?'Erreur marquée comme corrigée':'Erreur remise à revoir')}return}if(a==='clear-all'){if(confirm('Effacer TOUT ton carnet sur cet appareil ? Cette action est irréversible sans une sauvegarde.')){if(confirm('Dernière confirmation : tout supprimer ?')){db={sessions:[],goals:[],mistakes:[],statuses:{},statusHistory:[],currentSurah:null,vocab:[],guided:null,dinSeeded:true,onboarded:true,lastBackupAt:null,plannerStarted:localToday(),plannerTarget:0};journalDate=today;save();closeModal();nav('home');toast('Carnet vidé')}}return}});
+if(a==='toggle-known-surahs'){surahFilter=surahFilter==='known'?'all':'known';render();return}if(a==='new-word'){wordModal(null);return}if(a==='edit-word'){wordModal(id);return}if(a==='vocab-filter'){vocabFilter=id;render();return}if(a==='toggle-word'){let w=db.vocab.find(x=>x.id===id);if(w){w.known=!w.known;save();render();toast(w.known?'Mot marqué comme connu':'Mot remis à réviser')}return}if(a==='delete-word'){if(confirm('Supprimer ce mot du lexique ?')){db.vocab=db.vocab.filter(x=>x.id!==id);save();render()}return}if(a==='change-current'){currentModal();return}if(a==='add-goal'){goalModal();return}if(a==='new-session'){sessionModal(null,id?Number(id):null);return}if(a==='edit-session'){const target=db.sessions.find(x=>x.id===id);if(target?.reviewBlocks?.length)quickReviewModal(id);else sessionModal(id);return}if(a==='new-mistake'){mistakeModal(id);return}if(a==='set-current'){db.currentSurah=Number(id);if(sStatus(id)==='none')updateStatus(id,'learning');save();render();toast('Sourate en cours définie');return}if(a==='set-status'){updateStatus(id,btn.dataset.status);render();toast('Statut mis à jour');return}if(a==='open-surah'){rememberScroll();selectedSurah=Number(id);render();window.scrollTo({top:0,behavior:'instant'});return}if(a==='back-surah'){rememberScroll();selectedSurah=null;render();restoreScroll('surahs');return}if(a==='choose-tip'){tipSelected=id;render();return}if(a==='export'){exportData();return}if(a==='delete-goal'){if(confirm('Supprimer cet objectif ?')){db.goals=db.goals.filter(x=>x.id!==id);save();render()}return}if(a==='delete-session'){if(confirm('Supprimer cette séance et les erreurs qui y sont liées ?')){db.sessions=db.sessions.filter(x=>x.id!==id);db.mistakes=db.mistakes.filter(x=>x.sessionId!==id);save();render();toast('Séance supprimée')}return}if(a==='check-mistake'){const m=db.mistakes.find(x=>x.id===id);if(m){m.successDates=m.successDates||[];if(!m.successDates.includes(today)){m.successDates.push(today);save();render();toast('Récitation réussie aujourd’hui ✓')}}return}if(a==='delete-mistake'){if(confirm('Supprimer cette erreur du carnet ?')){db.mistakes=db.mistakes.filter(x=>x.id!==id);save();render()}return}if(a==='toggle-mistake'||a==='resolve-mistake'){let m=db.mistakes.find(x=>x.id===id);if(m){m.resolved=!m.resolved;m.resolvedAt=m.resolved?today:null;save();render();toast(m.resolved?'Erreur marquée comme corrigée':'Erreur remise à revoir')}return}if(a==='clear-all'){if(confirm('Effacer TOUT ton carnet sur cet appareil ? Cette action est irréversible sans une sauvegarde.')){if(confirm('Dernière confirmation : tout supprimer ?')){db={sessions:[],goals:[],mistakes:[],statuses:{},statusHistory:[],currentSurah:null,vocab:[],guided:null,dinSeeded:true,onboarded:true,lastBackupAt:null,plannerStarted:localToday(),plannerTarget:0,teacherTasks:[],teacherNotes:{}};journalDate=today;save();closeModal();nav('home');toast('Carnet vidé')}}return}});
 document.addEventListener('keydown',ev=>{if(ev.key==='Escape'){closeModal();closeMenu();}if((ev.key==='Enter'||ev.key===' ')&&ev.target.matches('[data-action="open-surah"]')){ev.preventDefault();ev.target.click()}});
-if(!db.plannerStarted)db.plannerStarted=localToday();if(hadStoredData)save();
-function refreshPlannerDay(){const now=localToday();if(now===today||document.querySelector('#modalwrap').classList.contains('show'))return;const old=today;today=now;if(goalDate===old)goalDate=now;if(journalDate===old)journalDate=now;render()}
+if(!db.plannerStarted)db.plannerStarted=localToday();if(!Array.isArray(db.teacherTasks))db.teacherTasks=[];if(!db.teacherNotes||typeof db.teacherNotes!=='object')db.teacherNotes={};if(hadStoredData)save();
+function refreshPlannerDay(){const now=localToday();if(now===today||document.querySelector('#modalwrap').classList.contains('show'))return;const old=today;today=now;if(goalDate===old)goalDate=now;if(journalDate===old)journalDate=now;if(programDate===old)programDate=now;render()}
 window.addEventListener('focus',refreshPlannerDay);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshPlannerDay()});setInterval(refreshPlannerDay,60000);
 document.querySelectorAll('[data-ico]').forEach(el=>el.innerHTML=ico(el.dataset.ico));render();if(!hadStoredData)setTimeout(showWelcome,80);if(!storeOK)toast('Le stockage local est indisponible. Pour un usage fiable, ouvre l’application depuis un site HTTPS.');if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
 </script>

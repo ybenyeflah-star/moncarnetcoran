@@ -1,27 +1,25 @@
-# Mon Carnet Coran — V23 — Planning automatique (GitHub Pages)
+# Mon Carnet Coran — V24 (GitHub Pages)
 
-Application de suivi de mémorisation du Coran. Interface mobile avec 5 onglets fixes : Accueil, Apprendre, Réviser, Sourates, Journal. Les outils secondaires (lexique, astuces, signes de lecture, sauvegardes) sont accessibles depuis le bouton en haut à droite.
+Carnet personnel de hifdh, pensé pour compléter le cours de Coran du lundi et les récitations sur Tarteel. Interface responsive avec quatre onglets : Accueil, Programme, Sourates et Journal.
 
-## Nouveau — Ma séance du jour
-- Accueil et onglet Réviser : planning calculé à partir du statut des sourates et des séances datées de ton journal.
-- À corriger : tous les jours ; à renforcer : tous les 3 jours ; maîtrisée : tous les 7 jours. Une erreur non résolue est plus prioritaire.
-- Passages récemment mémorisés : J+1, J+3, J+7, J+14 et J+30. Les passages non récités restent dus ; les nouvelles dates sont recalculées selon les séances enregistrées.
-- Récite sur Tarteel puis clique sur « Réciter » pour noter des trous, des hésitations ou une récitation fluide. Ton bilan est ajouté au journal. Une notation partielle ne valide pas toute la sourate.
-- L'objectif de révision en versets est calculé à partir du hifdh acquis, ou ajustable dans les réglages. Le lundi est consacré au cours, le vendredi à la consolidation et le dimanche au test.
-- Option de départ personnalisée pour Yasmin : ajoute les sourates 74 à 114 comme apprises à renforcer, sans modifier les statuts déjà renseignés comme appris ; Al-Muzzammil est proposée si aucune autre sourate n’est en cours.
-- Pas de connexion directe à Tarteel : les résultats sont notés manuellement. Les anciennes sauvegardes restent importables.
+## Fonctionnement
+- Accueil : indicateurs des sourates apprises, pourcentage sur 114 sourates, état des cinq statuts, régularité, versets mémorisés et progression des 30 juz’.
+- Programme : semaine du mardi au lundi. Ajouter les consignes de la prof (apprentissage, révision, correction), la sourate et le passage. Choisir un jour, ou « Répartir automatiquement ». Les passages longs peuvent être divisés en plusieurs portions ; les consignes sont conservées et modifiables. Les notes générales par semaine sont facultatives.
+- Les révisions personnelles sont recalculées depuis les statuts et le journal : À corriger tous les jours ; À renforcer tous les 3 jours ; Maîtrisée tous les 7 jours. Les nouveaux passages sont proposés à J+1, J+3, J+7, J+14 et J+30. Les tâches dues non effectuées restent à revoir. Une révision personnelle entièrement couverte par les consignes de la prof n’est pas proposée deux fois.
+- Les jours suivants proposent une prévision indicative (simulation jusqu’à 14 jours, sans modifier les données). Le planning réel se recalcule après chaque séance enregistrée.
+- La quantité quotidienne évolue avec les versets acquis, et peut être réglée. Un passage entier peut dépasser la quantité cible ; le reste reste disponible.
+- La saisie rapide permet de noter apprentissage ou récitation et, si nécessaire, les hésitations ou erreurs. Le journal et la progression se mettent à jour ensemble.
+- Les outils secondaires (lexique, astuces, signes de lecture, paramètres, sauvegardes) restent dans le menu. L’apprentissage guidé n’est plus l’écran principal. Les données existantes ne sont pas supprimées.
+- La progression par versets/juz’ compte les sourates déclarées apprises et les passages appris explicitement enregistrés dans le journal. Elle ne comptabilise pas de passages non renseignés.
+- Pas de synchronisation automatique avec Tarteel : les résultats sont renseignés après chaque récitation.
 
-## Publication
-1. Crée un dépôt public GitHub, par exemple `mon-carnet-coran`.
-2. Charge **les fichiers extraits de ce dossier directement à la racine du dépôt** (pas le fichier ZIP).
-3. Va dans Settings → Pages → Build and deployment → Deploy from a branch → `main`, `/(root)` → Save.
-4. Ouvre `https://TON-PSEUDO.github.io/mon-carnet-coran/`.
+## Publication et mise à jour
+1. Avant mise à jour, exporter une sauvegarde JSON dans Paramètres.
+2. Sur le dépôt GitHub Pages existant, remplacer **les fichiers extraits à la racine du dépôt** (ne pas charger le ZIP en tant que tel).
+3. Dans Settings → Pages → Build and deployment, conserver la branche et le répertoire déjà configurés (habituellement main, /(root)).
+4. Rouvrir l’adresse existante. Le cache hors ligne se met à jour. Si besoin, recharger la page.
 
-## Données personnelles
-Le dépôt ne contient aucune séance ou sauvegarde personnelle. Les données sont conservées localement dans le navigateur de chaque personne. Pour migrer depuis Netlify ou une ancienne adresse, exporter une sauvegarde JSON dans Paramètres sur l'ancien site, puis l'importer sur le nouveau.
+## Données
+Le code ne contient pas de séances personnelles. Les données sont conservées dans le navigateur, avec la même clé de stockage que la V23. Les sauvegardes V23 et précédentes restent importables, les nouvelles sauvegardes incluent aussi les consignes de la prof. Si tu changes de site ou d'appareil, exporte le JSON, puis importe-le sur le nouveau site. Une option facultative permet de renseigner les acquis de Yasmin (Juz ‘Amma + Al-Mursalat à Al-Muddaththir), sans écraser ses statuts déjà renseignés comme acquis.
 
-## Mises à jour
-Remplace les fichiers du dépôt avec ceux de la nouvelle version. Ne change pas l'adresse ni l'origine du site si tu souhaites conserver les données locales existantes.
-
-## À savoir
-La police Google Fonts utilise une ressource externe; si elle n'est pas disponible, l'interface utilise une police système moderne. L'application fonctionne aussi sans ces polices.
+La police Google Fonts est facultative ; l’application reste utilisable hors ligne avec une police système.
